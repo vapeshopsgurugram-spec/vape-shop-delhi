@@ -13,6 +13,8 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { STORE_INFO, CATEGORIES } from "@/data/products";
+import { LOCALITIES } from "@/data/localities";
+import { BRANDS } from "@/data/brands";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -289,6 +291,47 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* 2.5 Delhi Localities & Brand Fast Delivery Directory (Internal SEO Link Network) */}
+        <div className="py-6 border-b border-slate-800/80 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <span className="text-[11px] font-bold text-white uppercase tracking-wider">
+              Delhi NCR Express Delivery Hubs (20–40 Mins):
+            </span>
+            <span className="text-[11px] text-slate-500">
+              100+ Localities covered with Cash on Delivery (COD) &amp; Doorstep UPI
+            </span>
+          </div>
+
+          {/* Locality Chips Grid */}
+          <div className="flex flex-wrap gap-1.5 max-h-48 overflow-y-auto pr-1 scrollbar-thin scrollbar-thumb-slate-800">
+            {LOCALITIES.map((loc) => (
+              <Link
+                key={loc.slug}
+                href={`/vape-shop/${loc.slug}`}
+                className="px-2 py-0.5 rounded bg-slate-900 hover:bg-orange-950 border border-slate-800 hover:border-orange-500/50 text-[10px] sm:text-[11px] text-slate-400 hover:text-orange-300 transition-colors"
+                title={`Vape Shop in ${loc.name}, ${loc.zone}`}
+              >
+                Vape Shop {loc.name}
+              </Link>
+            ))}
+          </div>
+
+          {/* Top Brands Directory */}
+          <div className="pt-2 flex flex-wrap items-center gap-2">
+            <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mr-1">
+              Top Brands:
+            </span>
+            {BRANDS.map((b) => (
+              <Link
+                key={b.slug}
+                href={`/brand/${b.slug}`}
+                className="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-[11px] text-slate-300 hover:text-orange-300 hover:border-orange-500/40 transition-colors"
+              >
+                {b.name}
+              </Link>
+            ))}
+          </div>
+        </div>
         {/* 3. Popular Searches Cloud */}
         <div className="py-6 border-b border-slate-800/80 space-y-3">
           <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">

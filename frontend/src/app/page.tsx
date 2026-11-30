@@ -706,25 +706,49 @@ export default function HomePage() {
               <div className="space-y-1">
                 <span className="font-bold text-orange-700 block">South Delhi (20–30 Mins):</span>
                 <p className="text-[11px] leading-relaxed text-slate-500">
-                  Saket, Hauz Khas, Greater Kailash (GK 1 &amp; 2), Vasant Kunj, Vasant Vihar, Defence Colony, Green Park, South Extension, Malviya Nagar, Gulmohar Park.
+                  <Link href="/vape-shop/saket" className="hover:text-orange-600 underline">Saket</Link>,{" "}
+                  <Link href="/vape-shop/hauz-khas" className="hover:text-orange-600 underline">Hauz Khas</Link>,{" "}
+                  <Link href="/vape-shop/greater-kailash-1" className="hover:text-orange-600 underline">Greater Kailash</Link>,{" "}
+                  <Link href="/vape-shop/vasant-kunj" className="hover:text-orange-600 underline">Vasant Kunj</Link>,{" "}
+                  <Link href="/vape-shop/defence-colony" className="hover:text-orange-600 underline">Defence Colony</Link>,{" "}
+                  <Link href="/vape-shop/green-park" className="hover:text-orange-600 underline">Green Park</Link>,{" "}
+                  <Link href="/vape-shop/south-extension-1" className="hover:text-orange-600 underline">South Extension</Link>,{" "}
+                  <Link href="/vape-shop/malviya-nagar" className="hover:text-orange-600 underline">Malviya Nagar</Link>.
                 </p>
               </div>
               <div className="space-y-1">
                 <span className="font-bold text-orange-700 block">Central Delhi (15–25 Mins):</span>
                 <p className="text-[11px] leading-relaxed text-slate-500">
-                  Connaught Place (CP), Barakhamba Road, Karol Bagh, Chanakyapuri Diplomatic Enclave, Patel Nagar, Rajendra Nagar, Paharganj.
+                  <Link href="/vape-shop/connaught-place" className="hover:text-orange-600 underline">Connaught Place (CP)</Link>,{" "}
+                  <Link href="/vape-shop/karol-bagh" className="hover:text-orange-600 underline">Karol Bagh</Link>,{" "}
+                  <Link href="/vape-shop/chanakyapuri" className="hover:text-orange-600 underline">Chanakyapuri</Link>,{" "}
+                  <Link href="/vape-shop/patel-nagar" className="hover:text-orange-600 underline">Patel Nagar</Link>,{" "}
+                  <Link href="/vape-shop/rajendra-nagar" className="hover:text-orange-600 underline">Rajendra Nagar</Link>,{" "}
+                  <Link href="/vape-shop/paharganj" className="hover:text-orange-600 underline">Paharganj</Link>.
                 </p>
               </div>
               <div className="space-y-1">
                 <span className="font-bold text-orange-700 block">West &amp; North Delhi (25–35 Mins):</span>
                 <p className="text-[11px] leading-relaxed text-slate-500">
-                  Dwarka (Sectors 1–23), Punjabi Bagh, Rajouri Garden, Janakpuri, Rohini (Sectors 1–24), Pitampura, Model Town, Civil Lines, Shalimar Bagh.
+                  <Link href="/vape-shop/dwarka-sector-12" className="hover:text-orange-600 underline">Dwarka</Link>,{" "}
+                  <Link href="/vape-shop/punjabi-bagh" className="hover:text-orange-600 underline">Punjabi Bagh</Link>,{" "}
+                  <Link href="/vape-shop/rajouri-garden" className="hover:text-orange-600 underline">Rajouri Garden</Link>,{" "}
+                  <Link href="/vape-shop/janakpuri" className="hover:text-orange-600 underline">Janakpuri</Link>,{" "}
+                  <Link href="/vape-shop/rohini-sector-7" className="hover:text-orange-600 underline">Rohini</Link>,{" "}
+                  <Link href="/vape-shop/pitampura" className="hover:text-orange-600 underline">Pitampura</Link>,{" "}
+                  <Link href="/vape-shop/model-town" className="hover:text-orange-600 underline">Model Town</Link>,{" "}
+                  <Link href="/vape-shop/civil-lines" className="hover:text-orange-600 underline">Civil Lines</Link>.
                 </p>
               </div>
               <div className="space-y-1">
                 <span className="font-bold text-orange-700 block">East Delhi, Aerocity &amp; NCR:</span>
                 <p className="text-[11px] leading-relaxed text-slate-500">
-                  Mayur Vihar, Laxmi Nagar, Preet Vihar, Aerocity Hotels (JW Marriott, Andaz, Pullman), DLF Cyber City Gurgaon, Noida Sectors 18–62.
+                  <Link href="/vape-shop/mayur-vihar-phase-1" className="hover:text-orange-600 underline">Mayur Vihar</Link>,{" "}
+                  <Link href="/vape-shop/laxmi-nagar" className="hover:text-orange-600 underline">Laxmi Nagar</Link>,{" "}
+                  <Link href="/vape-shop/preet-vihar" className="hover:text-orange-600 underline">Preet Vihar</Link>,{" "}
+                  <Link href="/vape-shop/aerocity" className="hover:text-orange-600 underline">Aerocity Hotels</Link>,{" "}
+                  <Link href="/vape-shop/dlf-cyber-city" className="hover:text-orange-600 underline">Cyber City Gurgaon</Link>,{" "}
+                  <Link href="/vape-shop/noida-sector-18" className="hover:text-orange-600 underline">Noida Sector 18</Link>.
                 </p>
               </div>
             </div>
