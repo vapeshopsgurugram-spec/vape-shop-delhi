@@ -234,7 +234,7 @@ export default function HomePage() {
       url: `https://www.vapeshop-delhi.com/product/${prod.slug}`,
       image: prod.image?.startsWith("http")
         ? prod.image
-        : `https://www.vapeshop-delhi.com${prod.image || "/products/elfbar-gh23000-bluerazz.webp"}`,
+        : `https://www.vapeshop-delhi.com${prod.image || "/products/ebcreate-bc5000-disposable-pod-device.webp"}`,
     })),
   };
 
