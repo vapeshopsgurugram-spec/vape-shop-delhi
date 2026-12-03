@@ -99,7 +99,7 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* Contact Pills */}
+            {/* Contact Pills (WhatsApp & Email Only - No Call Feature) */}
             <div className="flex flex-wrap gap-2 pt-1">
               <a
                 href={`https://wa.me/${STORE_INFO.whatsappNumber}?text=${encodeURIComponent(
@@ -110,14 +110,7 @@ export default function Footer() {
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/25 text-xs font-bold transition-colors"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
-                <span>{STORE_INFO.phone}</span>
-              </a>
-              <a
-                href={`tel:${STORE_INFO.phone}`}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-orange-400 text-xs font-semibold transition-colors"
-              >
-                <Phone className="w-3.5 h-3.5 text-orange-400" />
-                <span>Call Helpline</span>
+                <span>WhatsApp: {STORE_INFO.phone}</span>
               </a>
               <a
                 href={`mailto:${STORE_INFO.email}`}

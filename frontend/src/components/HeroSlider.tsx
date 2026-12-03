@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, Phone, ShoppingBag, Flame } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin, ShoppingBag, Flame } from "lucide-react";
 import { STORE_INFO } from "@/data/products";
 
 const SLIDES = [
@@ -240,40 +240,33 @@ export default function HeroSlider() {
             </div>
           </Link>
 
-          {/* 2. Delhi Helpline (Call) */}
-          <a
-            href={`tel:${STORE_INFO.phone}`}
-            aria-label="Call Delhi Helpline"
+          {/* 2. Delhi Express Locations (No Call Feature) */}
+          <Link
+            href="/locations"
+            aria-label="Explore Delhi Delivery Locations"
             className="group relative flex items-center justify-center sm:justify-between gap-3 p-2.5 sm:p-4 rounded-[20px] sm:rounded-[28px] bg-white border border-orange-200/80 shadow-[0_6px_20px_-4px_rgba(255,107,0,0.12)] hover:shadow-[0_16px_36px_-6px_rgba(255,107,0,0.22)] hover:border-orange-300 hover:-translate-y-0.5 sm:hover:-translate-y-1 active:scale-95 transition-all duration-300 overflow-hidden cursor-pointer"
           >
             {/* Ambient Aurora Soft Blur Glow */}
             <div className="absolute -top-7 -right-7 w-28 h-28 bg-gradient-to-br from-orange-200/50 to-amber-100/40 rounded-full blur-2xl pointer-events-none" />
             <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-orange-100/40 rounded-full blur-xl pointer-events-none" />
 
-            {/* Icon: Orange Squircle with Broadcast/Sound Waves */}
+            {/* Icon: Orange Squircle with MapPin */}
             <div className="relative shrink-0">
-              {/* 2 Sound / Broadcast Wave Arcs */}
-              <div className="absolute -top-1.5 -right-1.5 sm:-top-2 sm:-right-2 text-[#ff6600] z-10 transition-transform group-hover:scale-125">
-                <svg className="w-3.5 h-3.5 sm:w-4 sm:h-4" viewBox="0 0 16 16" fill="none">
-                  <path d="M4 12A8 8 0 0 1 12 4" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-                  <path d="M7 12A5 5 0 0 1 12 7" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-                </svg>
-              </div>
               <div className="w-11 h-11 sm:w-13 sm:h-13 rounded-[16px] sm:rounded-[18px] bg-gradient-to-b from-[#ff8500] to-[#ff4e00] text-white flex items-center justify-center shadow-[0_8px_18px_-3px_rgba(255,78,0,0.4)] group-hover:scale-105 transition-transform duration-300">
-                <Phone className="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.2] fill-white" />
+                <MapPin className="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.2]" />
               </div>
             </div>
 
             {/* Desktop Center: Text (Hidden on Phone Mode) */}
             <div className="hidden sm:block min-w-0 flex-1 relative z-10 pl-1">
               <span className="block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#ff5500] leading-none mb-1">
-                DELHI HELPLINE
+                114+ DELHI HUBS
               </span>
               <h3 className="text-[14px] sm:text-[16px] font-bold text-slate-900 leading-tight truncate group-hover:text-orange-600 transition-colors">
-                Call {STORE_INFO.phone}
+                Store Locations
               </h3>
               <p className="text-[11px] sm:text-[12px] font-medium text-slate-400 truncate mt-0.5">
-                Mon - Sat, 10AM - 8PM
+                20–60 Min Express Zones
               </p>
             </div>
 
@@ -281,7 +274,7 @@ export default function HeroSlider() {
             <div className="hidden sm:flex w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#fff1e7] text-[#ff5500] group-hover:bg-[#ff5500] group-hover:text-white items-center justify-center shrink-0 transition-all duration-300 relative z-10 shadow-2xs">
               <ChevronRight className="w-4 h-4 stroke-[3] group-hover:translate-x-0.5 transition-transform" />
             </div>
-          </a>
+          </Link>
 
           {/* 3. WhatsApp Order */}
           <a

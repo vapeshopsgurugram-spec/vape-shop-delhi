@@ -72,8 +72,8 @@ export default function Navbar() {
     },
     {
       label: "Locations",
-      href: "/#delivery-zones",
-      active: pathname.startsWith("/vape-shop/"),
+      href: "/locations",
+      active: pathname === "/locations" || pathname.startsWith("/vape-shop/"),
     },
     {
       label: "Blog",
