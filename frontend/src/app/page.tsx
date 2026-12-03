@@ -189,6 +189,18 @@ const FAQS = [
     q: "What nicotine strengths are available at Vape Shop Delhi?",
     a: "We offer premium disposable vapes and nicotine salts ranging from 20mg (2%) for a smooth, milder throat hit to 50mg (5%) for users seeking a stronger, satisfying experience. All our e-liquids are 100% factory-sealed imported brands including VGod, Nasty Juice, and Dinner Lady.",
   },
+  {
+    q: "Where can I buy IQOS ILUMA i Prime and IQOS ILUMA i One in Delhi?",
+    a: "Vape Shop Delhi stocks 100% authentic imported IQOS ILUMA i Prime, IQOS ILUMA i One Slate Blue, Moss Green, and Neon Multi-Color editions. Enjoy 30–60 minute express doorstep delivery across South Delhi, Connaught Place, Aerocity, Gurgaon, and Noida.",
+  },
+  {
+    q: "What is the disposable vape price in Delhi (2026)?",
+    a: "Authentic disposable vapes in Delhi start at ₹1,350 for 5,000-puff classics (EBCREATE BC5000), ₹2,000–₹2,500 for 13K–40K puff smart devices (Elfbar Raya D3, Ice King 40K, IGET B5000), and ₹2,700–₹3,500 for 50K–80K ultra-capacity vapes (IGET Move B50000, Geek Bar Burj 80K).",
+  },
+  {
+    q: "Is there a vape shop open now near me in Delhi for urgent delivery?",
+    a: "Yes! Our Delhi NCR express dispatch hubs in Saket, Connaught Place, Dwarka, Rohini, Mayur Vihar, and Aerocity operate daily from 10:00 AM to 11:30 PM. Message our WhatsApp desk (+91 77422 43176) for instant 30–60 minute doorstep delivery.",
+  },
 ];
 
 export default function HomePage() {
