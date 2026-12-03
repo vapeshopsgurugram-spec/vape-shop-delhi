@@ -96,12 +96,12 @@ export default function HomeCatalogSection() {
 
           {CATEGORIES.map((cat) => {
             const isActive =
-              selectedCategory === cat.id || selectedCategory === cat.slug;
+              selectedCategory === cat.slug || selectedCategory === cat.id;
             return (
               <button
                 key={cat.id}
                 type="button"
-                onClick={() => setSelectedCategory(cat.id)}
+                onClick={() => setSelectedCategory(cat.slug)}
                 className={`shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
                   isActive
                     ? "bg-gradient-to-r from-orange-500 to-amber-500 text-white shadow-md shadow-orange-500/20"

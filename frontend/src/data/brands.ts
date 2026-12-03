@@ -117,6 +117,15 @@ export const BRANDS: BrandInfo[] = [
     description: "Vaporesso's Corex mesh tech and SSS leak-resistant pods have made the XROS series one of the top-rated open pod systems worldwide.",
     features: ["Corex Heating Tech for 50% Longer Coil Life", "SSS Leak-Resistant Architecture", "Precision Airflow Slider", "Pulse Mode Power Boost"],
   },
+  {
+    slug: "iqos",
+    name: "IQOS ILUMA",
+    origin: "Switzerland / Global",
+    bestKnownFor: "IQOS ILUMA i Prime, ILUMA i One Slate Blue, Moss Green, Neon Edition",
+    tagline: "Next-Generation Bladeless Smartcore Induction Heated Tobacco",
+    description: "IQOS ILUMA uses revolutionary bladeless Smartcore Induction technology to heat TEREA tobacco sticks cleanly without burning, ash, or blade cleaning.",
+    features: ["Bladeless Smartcore Induction", "AutoStart & FlexPuff Tech", "Zero Ash & Zero Blade Cleaning", "100% Sealed Imported Kits"],
+  },
 ];
 
 export function getBrandBySlug(slug: string): BrandInfo | undefined {

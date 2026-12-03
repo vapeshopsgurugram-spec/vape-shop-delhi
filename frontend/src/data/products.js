@@ -17,8 +17,8 @@ export const STORE_INFO = {
 };
 
 export const CATEGORIES = [
-  { id: "disposables", name: "Disposable Vapes", slug: "disposable-vapes", count: 19 },
-  { id: "pod-systems", name: "Pod Systems & Kits", slug: "pod-systems", count: 5 },
+  { id: "disposables", name: "Disposable Vapes", slug: "disposable-vapes", count: 32 },
+  { id: "pod-systems", name: "Pod Systems & Kits", slug: "pod-systems", count: 12 },
   { id: "e-liquids", name: "Nic Salts & E-Liquids", slug: "e-liquids", count: 2 },
   { id: "coils-pods", name: "Replacement Coils & Pods", slug: "coils-pods", count: 1 },
 ];
@@ -1597,6 +1597,1042 @@ export const PRODUCTS = [
     image: "/products/arabisk-premium-disposable-vape-40k-puffs.webp",
     cardImage: "/products/arabisk-premium-disposable-vape-40k-puffs.webp",
     themeGradient: "from-amber-200 via-yellow-100 to-amber-50",
+  },
+  {
+    "id": "p-iget-move-b50k-blueberry-raspberry-ice",
+    "slug": "iget-move-b50000-blueberry-raspberry-ice",
+    "name": "IGET Move B50000 Blueberry Raspberry Ice",
+    "subtitle": "50,000 Puffs | Dual Mesh Coil | Type-C Rechargeable | Delhi Express",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IGET",
+    "category": "disposable-vapes",
+    "price": 2700,
+    "originalPrice": 3200,
+    "rating": 4.9,
+    "reviewsCount": 142,
+    "soldCount": "950+",
+    "badge": "50K Ultra Puffs",
+    "puffs": 50000,
+    "features": [
+      {
+        "text": "50,000 Pure Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Blueberry Raspberry Ice",
+        "icon": "leaf"
+      },
+      {
+        "text": "Dual Mesh Coil",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy authentic IGET Move B50000 Blueberry Raspberry Ice in Delhi with 30–60 minute express doorstep delivery. Engineered with high-capacity dual mesh coils and a crisp berry-menthol finish for weeks of uninterrupted performance.",
+    "productDetails": [
+      "100% Genuine factory-sealed IGET Move B50000 with holographic scratch-off QR verification",
+      "Massive 50,000 puffs lifespan with Type-C fast rechargeable battery",
+      "Rich Blueberry Raspberry Ice flavor with smooth chilled exhale",
+      "Discreet unbranded packaging with 30–60 min delivery across South, Central, West & North Delhi"
+    ],
+    "flavors": [
+      "Blueberry Raspberry Ice"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 50,000 Puffs",
+      "Brand": "IGET",
+      "Charging": "Type-C Rechargeable",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/1.png"
+  },
+  {
+    "id": "p-elfbar-ice-king-40k-blue-razz-mint",
+    "slug": "elfbar-ice-king-40k-puffs-blue-razz-miami-mint",
+    "name": "ELFBAR Ice King 40K Puffs (Blue Razz / Miami Mint)",
+    "subtitle": "40,000 Puffs | 5-Level Ice Control | Smart Display",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 3000,
+    "rating": 4.9,
+    "reviewsCount": 210,
+    "soldCount": "1.4k+",
+    "badge": "Ice Control 40K",
+    "puffs": 40000,
+    "features": [
+      {
+        "text": "40,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "5-Level Ice Switch",
+        "icon": "diamond"
+      },
+      {
+        "text": "Blue Razz & Miami Mint",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Rechargeable",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order original ELFBAR Ice King 40K Puffs (Blue Razz / Miami Mint) in Delhi. Features customizable 5-level cooling control and smart battery/e-liquid screen with instant 30–60 min delivery across Delhi NCR.",
+    "productDetails": [
+      "100% Authentic ELFBAR Ice King with official scannable scratch QR code",
+      "5-stage adjustable cooling intensity tailored for Delhi weather",
+      "Dual mesh heating system for consistent Blue Razz & Miami Mint flavor",
+      "30–60 min express courier delivery across all Delhi pin codes"
+    ],
+    "flavors": [
+      "Blue Razz Ice",
+      "Miami Mint"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 40,000 Puffs",
+      "Brand": "ELFBAR",
+      "Cooling": "5-Level Adjustable Ice",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/2.png"
+  },
+  {
+    "id": "p-iget-move-b50k-cherry-berry-ice",
+    "slug": "iget-move-b50000-cherry-berry-ice",
+    "name": "IGET Move B50000 Cherry Berry Ice",
+    "subtitle": "50,000 Puffs | Sweet Cherry & Wild Berry Chill",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IGET",
+    "category": "disposable-vapes",
+    "price": 2700,
+    "originalPrice": 3200,
+    "rating": 4.8,
+    "reviewsCount": 118,
+    "soldCount": "780+",
+    "badge": "50K Best Seller",
+    "puffs": 50000,
+    "features": [
+      {
+        "text": "50,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Cherry Berry Ice",
+        "icon": "leaf"
+      },
+      {
+        "text": "Mesh Coil Tech",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Charging",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Get the original IGET Move B50000 Cherry Berry Ice delivered in Delhi within 30–60 minutes. Bold sweet cherry layered with tart berries and an icy finish.",
+    "productDetails": [
+      "Factory sealed IGET Move B50000 with verifiable scratch security seal",
+      "50,000 puffs high-endurance reservoir",
+      "Fast same-day courier across South Delhi, CP, Dwarka, Rohini & NCR"
+    ],
+    "flavors": [
+      "Cherry Berry Ice"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 50,000 Puffs",
+      "Brand": "IGET",
+      "Charging": "Type-C Fast Charge",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/3.png"
+  },
+  {
+    "id": "p-iget-b5000-blueberry-ice-40k",
+    "slug": "iget-b5000-blueberry-ice-40k-digital-display",
+    "name": "IGET B5000 Blueberry Ice (40K Digital Display)",
+    "subtitle": "40,000 Puffs | Smart Digital Screen | Blueberry Ice",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IGET",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 2950,
+    "rating": 4.8,
+    "reviewsCount": 130,
+    "soldCount": "820+",
+    "badge": "Digital Display",
+    "puffs": 40000,
+    "features": [
+      {
+        "text": "40,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "HD Digital Screen",
+        "icon": "diamond"
+      },
+      {
+        "text": "Blueberry Ice",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Rechargeable",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy IGET B5000 Blueberry Ice (40K Digital Display) in Delhi. Features a crystal-clear LED battery and e-liquid display with crisp blueberry menthol flavor.",
+    "productDetails": [
+      "100% Authentic IGET device with holographic QR code",
+      "Real-time battery & juice percentage digital display",
+      "Express 30–60 min delivery in Delhi & NCR"
+    ],
+    "flavors": [
+      "Blueberry Ice"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 40,000 Puffs",
+      "Brand": "IGET",
+      "Display": "Smart Digital LED",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/4.png"
+  },
+  {
+    "id": "p-iget-move-b50k-2in1-strawberry-kiwi-watermelon",
+    "slug": "iget-move-b50000-2-in-1-strawberry-kiwi-watermelon",
+    "name": "IGET Move B50000 2-in-1 (Strawberry Kiwi & Watermelon)",
+    "subtitle": "50,000 Puffs | Dual Flavor Switch | 2-in-1 Tank",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IGET",
+    "category": "disposable-vapes",
+    "price": 2700,
+    "originalPrice": 3250,
+    "rating": 4.9,
+    "reviewsCount": 165,
+    "soldCount": "1.1k+",
+    "badge": "2-in-1 Flavor",
+    "puffs": 50000,
+    "features": [
+      {
+        "text": "50,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "2-in-1 Dual Flavor",
+        "icon": "diamond"
+      },
+      {
+        "text": "Strawberry Kiwi + Watermelon",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Rechargeable",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Switch effortlessly between Strawberry Kiwi and Lush Watermelon in one device with the IGET Move B50000 2-in-1. Available with 30–60 min delivery in Delhi.",
+    "productDetails": [
+      "Authentic dual-chamber 2-in-1 flavor switching system",
+      "50,000 puffs massive capacity with scratch QR code",
+      "Discreet doorstep delivery across Delhi NCR"
+    ],
+    "flavors": [
+      "Strawberry Kiwi",
+      "Watermelon Ice"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 50,000 Puffs",
+      "Brand": "IGET",
+      "Mode": "2-in-1 Flavor Switch",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/5.png"
+  },
+  {
+    "id": "p-elfbar-raya-d1-blue-razz-ice",
+    "slug": "elfbar-raya-d1-blue-razz-ice-13000-puffs",
+    "name": "ELFBAR Raya D1 Blue Razz Ice",
+    "subtitle": "13,000 Puffs | Sunit Edition | Smart Side Screen",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2000,
+    "originalPrice": 2450,
+    "rating": 4.8,
+    "reviewsCount": 190,
+    "soldCount": "1.3k+",
+    "badge": "Classic Raya D1",
+    "puffs": 13000,
+    "features": [
+      {
+        "text": "13,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Blue Razz Ice",
+        "icon": "leaf"
+      },
+      {
+        "text": "Smart LED Screen",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy authentic ELFBAR Raya D1 Blue Razz Ice in Delhi. Sleek ergonomic grip, smart liquid & battery indicator, and signature tangy blue raspberry ice flavor.",
+    "productDetails": [
+      "100% Genuine ELFBAR Raya D1 with scratch QR verification",
+      "Compact pocket-friendly design with anti-dry burn tech",
+      "Same-hour express delivery across Delhi"
+    ],
+    "flavors": [
+      "Blue Razz Ice"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 13,000 Puffs",
+      "Brand": "ELFBAR",
+      "Charging": "Type-C",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/6.png"
+  },
+  {
+    "id": "p-iget-move-b50k-2in1-original-blue-monster",
+    "slug": "iget-move-b50000-2-in-1-original-blue-monster",
+    "name": "IGET Move B50000 2-in-1 (Original & Blue Monster)",
+    "subtitle": "50,000 Puffs | Dual Flavor Switch | Energy & Berry",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IGET",
+    "category": "disposable-vapes",
+    "price": 2700,
+    "originalPrice": 3250,
+    "rating": 4.9,
+    "reviewsCount": 128,
+    "soldCount": "890+",
+    "badge": "2-in-1 Dual",
+    "puffs": 50000,
+    "features": [
+      {
+        "text": "50,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Original + Blue Monster",
+        "icon": "leaf"
+      },
+      {
+        "text": "Dual Mesh System",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Rechargeable",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order IGET Move B50000 2-in-1 (Original & Blue Monster) in Delhi. Two bold flavors in one long-lasting 50K puff rechargeable disposable.",
+    "productDetails": [
+      "100% Genuine IGET Move with holographic verification sticker",
+      "Instant flavor toggle between Original and Blue Monster",
+      "Express 30–60 min delivery in Delhi & NCR"
+    ],
+    "flavors": [
+      "Original",
+      "Blue Monster"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 50,000 Puffs",
+      "Brand": "IGET",
+      "Mode": "2-in-1 Dual Tank",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/7.png"
+  },
+  {
+    "id": "p-iget-b5000-strawberry-raspberry",
+    "slug": "iget-b5000-strawberry-raspberry-40k",
+    "name": "IGET B5000 Strawberry Raspberry",
+    "subtitle": "40,000 Puffs | Sweet Strawberry & Tangy Raspberry",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IGET",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 2950,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "soldCount": "720+",
+    "badge": "40K Berry Blend",
+    "puffs": 40000,
+    "features": [
+      {
+        "text": "40,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Strawberry Raspberry",
+        "icon": "leaf"
+      },
+      {
+        "text": "Digital Display",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy authentic IGET B5000 Strawberry Raspberry in Delhi. Smooth berry fusion with crisp airflow and digital battery indicator.",
+    "productDetails": [
+      "Factory sealed IGET B5000 with scratch-off QR authentication",
+      "Up to 40,000 puffs with rechargeable Type-C cell",
+      "30–60 min courier across South, Central, West & North Delhi"
+    ],
+    "flavors": [
+      "Strawberry Raspberry"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 40,000 Puffs",
+      "Brand": "IGET",
+      "Charging": "Type-C",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/8.png"
+  },
+  {
+    "id": "p-iqos-iluma-i-prime",
+    "slug": "iqos-iluma-i-prime-heated-tobacco-kit-delhi",
+    "name": "IQOS ILUMA i Prime Heated Tobacco Kit",
+    "subtitle": "Flagship Smartcore Induction | Touch Screen | TEREA Compatible",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IQOS",
+    "category": "pod-systems",
+    "price": 22500,
+    "originalPrice": 25500,
+    "rating": 5,
+    "reviewsCount": 95,
+    "soldCount": "410+",
+    "badge": "Flagship IQOS",
+    "features": [
+      {
+        "text": "Smartcore Induction",
+        "icon": "diamond"
+      },
+      {
+        "text": "Touch Screen Holder",
+        "icon": "battery"
+      },
+      {
+        "text": "Pause Mode & FlexPuff",
+        "icon": "leaf"
+      },
+      {
+        "text": "100% Sealed Import",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy 100% authentic IQOS ILUMA i Prime Heated Tobacco Kit in Delhi. The flagship bladeless Smartcore Induction system featuring an interactive Touch Screen, Pause Mode, and FlexPuff technology.",
+    "productDetails": [
+      "100% Genuine imported IQOS ILUMA i Prime sealed retail box",
+      "Interactive Touch Screen displays remaining puffs and preheat status",
+      "Bladeless Smartcore Induction — zero cleaning required, compatible with TEREA sticks",
+      "Priority same-hour express delivery across South Delhi, CP, Gurgaon & Noida"
+    ],
+    "flavors": [
+      "Obsidian Black",
+      "Breeze Blue",
+      "Garnet Red"
+    ],
+    "specifications": {
+      "Brand": "IQOS",
+      "Model": "ILUMA i Prime",
+      "Heating Tech": "Smartcore Induction (Bladeless)",
+      "Compatibility": "TEREA Tobacco Sticks",
+      "Charging": "USB Type-C"
+    },
+    "inStock": true,
+    "image": "/products/9.png"
+  },
+  {
+    "id": "p-iqos-iluma-i-one-slate-blue",
+    "slug": "iqos-iluma-i-one-slate-blue-kit-delhi",
+    "name": "IQOS ILUMA i One Slate Blue Kit",
+    "subtitle": "All-in-One Pocket Design | 20 Consecutive Uses | Slate Blue",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IQOS",
+    "category": "pod-systems",
+    "price": 12500,
+    "originalPrice": 14500,
+    "rating": 4.9,
+    "reviewsCount": 84,
+    "soldCount": "530+",
+    "badge": "All-in-One IQOS",
+    "features": [
+      {
+        "text": "20 Consecutive Uses",
+        "icon": "battery"
+      },
+      {
+        "text": "AutoStart & FlexPuff",
+        "icon": "diamond"
+      },
+      {
+        "text": "Slate Blue Finish",
+        "icon": "leaf"
+      },
+      {
+        "text": "Bladeless Induction",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order original IQOS ILUMA i One Slate Blue Kit in Delhi. Compact all-in-one heated tobacco device delivering up to 20 consecutive uses per full charge with AutoStart convenience.",
+    "productDetails": [
+      "100% Authentic factory-sealed IQOS ILUMA i One Slate Blue",
+      "Up to 20 consecutive uses on a single charge with fast Type-C charging",
+      "Bladeless induction heating compatible with TEREA sticks",
+      "Express 30–60 min delivery across Delhi NCR"
+    ],
+    "flavors": [
+      "Slate Blue"
+    ],
+    "specifications": {
+      "Brand": "IQOS",
+      "Model": "ILUMA i One",
+      "Color": "Slate Blue",
+      "Battery": "20 Consecutive Uses"
+    },
+    "inStock": true,
+    "image": "/products/10.png"
+  },
+  {
+    "id": "p-elfbar-raya-d3-pro-30k-black-gold",
+    "slug": "elfbar-raya-d3-pro-30k-black-gold-edition",
+    "name": "ELFBAR Raya D3 Pro 30K Black Gold Edition",
+    "subtitle": "30,000 Puffs | Triple Output Mode | Luxury Black Gold",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 2999,
+    "rating": 4.9,
+    "reviewsCount": 175,
+    "soldCount": "1.2k+",
+    "badge": "Black Gold 30K",
+    "puffs": 30000,
+    "features": [
+      {
+        "text": "30,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Lite / Smooth / Turbo",
+        "icon": "diamond"
+      },
+      {
+        "text": "Black Gold Finish",
+        "icon": "leaf"
+      },
+      {
+        "text": "Smart Curved Screen",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy ELFBAR Raya D3 Pro 30K Black Gold Edition in Delhi. Features a luxury black-and-gold chassis, curved digital screen, and 3-stage wattage modes (Lite, Smooth, Turbo).",
+    "productDetails": [
+      "100% Original ELFBAR Raya D3 Pro with official scratch QR code",
+      "3 adjustable power modes for customized cloud and throat hit",
+      "30–60 min doorstep delivery in Delhi"
+    ],
+    "flavors": [
+      "Grape Ice",
+      "Peach Ice",
+      "Watermelon Ice",
+      "Blueberry Mint"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 30,000 Puffs",
+      "Brand": "ELFBAR",
+      "Modes": "Lite / Smooth / Turbo",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/11.png"
+  },
+  {
+    "id": "p-elfbar-raya-d3-25k-flavor-showcase",
+    "slug": "elfbar-raya-d3-25k-puffs-flavor-showcase",
+    "name": "ELFBAR Raya D3 25K Puffs Flavor Showcase",
+    "subtitle": "25,000 Puffs | Tri-Mode Power | Digital Side Display",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2000,
+    "originalPrice": 2500,
+    "rating": 4.8,
+    "reviewsCount": 158,
+    "soldCount": "1.1k+",
+    "badge": "25K Popular",
+    "puffs": 25000,
+    "features": [
+      {
+        "text": "25,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "3 Power Modes",
+        "icon": "diamond"
+      },
+      {
+        "text": "All Top Flavors",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order genuine ELFBAR Raya D3 25K Puffs in Delhi. Renowned for its crisp digital display, adjustable airflow, and huge lineup of authentic fruit & ice flavors.",
+    "productDetails": [
+      "100% Authentic ELFBAR Raya D3 with scannable QR verification",
+      "25,000 puffs capacity with Lite, Smooth & Turbo output",
+      "Same-hour express delivery across Delhi NCR"
+    ],
+    "flavors": [
+      "Watermelon Ice",
+      "Double Mango",
+      "Kiwi Passion Fruit Guava",
+      "Blue Razz Ice"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 25,000 Puffs",
+      "Brand": "ELFBAR",
+      "Charging": "Type-C",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/12.png"
+  },
+  {
+    "id": "p-elfbar-ice-king-40k-fruit-edition",
+    "slug": "elfbar-ice-king-40k-fruit-edition",
+    "name": "ELFBAR Ice King 40K Fruit Edition",
+    "subtitle": "40,000 Puffs | 5-Level Coolness | Exotic Fruit Blends",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 3000,
+    "rating": 4.9,
+    "reviewsCount": 136,
+    "soldCount": "910+",
+    "badge": "Fruit Edition 40K",
+    "puffs": 40000,
+    "features": [
+      {
+        "text": "40,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "5-Level Ice Control",
+        "icon": "diamond"
+      },
+      {
+        "text": "Tropical Fruit Blends",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Rechargeable",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy ELFBAR Ice King 40K Fruit Edition in Delhi. Packed with juicy tropical fruit formulations and a 5-step ice level slider for personalized cooling.",
+    "productDetails": [
+      "100% Genuine ELFBAR Ice King Fruit Edition with factory QR code",
+      "Massive 40,000 puff capacity with smart LED screen",
+      "Express 30–60 min delivery across Delhi"
+    ],
+    "flavors": [
+      "Mango Peach",
+      "Watermelon Ice",
+      "Strawberry Kiwi",
+      "Mixed Berry"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 40,000 Puffs",
+      "Brand": "ELFBAR",
+      "Cooling": "5-Level Adjustable",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/13.png"
+  },
+  {
+    "id": "p-elfbar-raya-sobo-40k-gold-edition",
+    "slug": "elfbar-raya-sobo-40k-puffs-gold-edition",
+    "name": "ELFBAR Raya Sobo 40K Puffs Gold Edition",
+    "subtitle": "40,000 Puffs | Premium Gold Finish | Dual Mesh",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 3000,
+    "rating": 4.9,
+    "reviewsCount": 114,
+    "soldCount": "760+",
+    "badge": "Gold Edition 40K",
+    "puffs": 40000,
+    "features": [
+      {
+        "text": "40,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Luxury Gold Finish",
+        "icon": "diamond"
+      },
+      {
+        "text": "Dual Mesh Coil",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Charging",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order ELFBAR Raya Sobo 40K Puffs Gold Edition in Delhi. Premium metallic gold finish paired with 40,000 puffs and ultra-smooth dual mesh vapor.",
+    "productDetails": [
+      "100% Original ELFBAR Raya Sobo Gold Edition with scratch QR seal",
+      "40,000 puffs high-capacity rechargeable tank",
+      "30–60 min doorstep delivery in Delhi NCR"
+    ],
+    "flavors": [
+      "Blueberry Ice",
+      "Grape Mint",
+      "Lush Ice",
+      "Miami Mint"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 40,000 Puffs",
+      "Brand": "ELFBAR",
+      "Finish": "Gold Edition",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/14.png"
+  },
+  {
+    "id": "p-elfbar-ice-king-40k-summer-edition",
+    "slug": "elfbar-ice-king-40k-summer-edition",
+    "name": "ELFBAR Ice King 40K Summer Edition",
+    "subtitle": "40,000 Puffs | Summer Chill | 5-Level Ice Control",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "ELFBAR",
+    "category": "disposable-vapes",
+    "price": 2500,
+    "originalPrice": 3000,
+    "rating": 4.9,
+    "reviewsCount": 148,
+    "soldCount": "1.0k+",
+    "badge": "Summer Chill 40K",
+    "puffs": 40000,
+    "features": [
+      {
+        "text": "40,000 Puffs",
+        "icon": "battery"
+      },
+      {
+        "text": "Summer Chill Blends",
+        "icon": "leaf"
+      },
+      {
+        "text": "5-Level Ice Switch",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy authentic ELFBAR Ice King 40K Summer Edition in Delhi. Engineered for maximum refreshment with 5-level adjustable coolness and 40,000 puffs.",
+    "productDetails": [
+      "100% Authentic ELFBAR Ice King Summer Edition with scratch QR code",
+      "Built-in smart display for battery & e-liquid monitoring",
+      "Express delivery across Delhi NCR in 30–60 minutes"
+    ],
+    "flavors": [
+      "Mango Ice",
+      "Watermelon Ice",
+      "Grape Ice",
+      "Triple Mint"
+    ],
+    "specifications": {
+      "Puff Count": "Up to 40,000 Puffs",
+      "Brand": "ELFBAR",
+      "Edition": "Summer Edition",
+      "Nicotine": "50mg (5%)"
+    },
+    "inStock": true,
+    "image": "/products/15.png"
+  },
+  {
+    "id": "p-iqos-iluma-i-one-neon-multicolor",
+    "slug": "iqos-iluma-i-one-neon-multi-color-edition",
+    "name": "IQOS ILUMA i One Neon Multi-Color Edition",
+    "subtitle": "Limited Neon Edition | 20 Consecutive Uses | Bladeless",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IQOS",
+    "category": "pod-systems",
+    "price": 12500,
+    "originalPrice": 14900,
+    "rating": 4.9,
+    "reviewsCount": 68,
+    "soldCount": "340+",
+    "badge": "Limited Edition",
+    "features": [
+      {
+        "text": "Limited Neon Finish",
+        "icon": "diamond"
+      },
+      {
+        "text": "20 Consecutive Uses",
+        "icon": "battery"
+      },
+      {
+        "text": "TEREA Compatible",
+        "icon": "leaf"
+      },
+      {
+        "text": "100% Sealed Import",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy limited-edition IQOS ILUMA i One Neon Multi-Color Edition in Delhi. Vibrant multi-color gradient body with bladeless Smartcore Induction heating.",
+    "productDetails": [
+      "100% Genuine imported IQOS ILUMA i One Neon Edition",
+      "20 consecutive uses per charge with AutoStart & FlexPuff",
+      "Fast 30–60 min delivery in South Delhi, CP, Gurgaon & Noida"
+    ],
+    "flavors": [
+      "Neon Multi-Color"
+    ],
+    "specifications": {
+      "Brand": "IQOS",
+      "Model": "ILUMA i One",
+      "Edition": "Neon Multi-Color",
+      "Compatibility": "TEREA Sticks"
+    },
+    "inStock": true,
+    "image": "/products/16.png"
+  },
+  {
+    "id": "p-iqos-iluma-i-one-moss-green",
+    "slug": "iqos-iluma-i-one-moss-green-edition",
+    "name": "IQOS ILUMA i One Moss Green Edition",
+    "subtitle": "All-in-One Induction | Moss Green | 20 Uses Per Charge",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "IQOS",
+    "category": "pod-systems",
+    "price": 12500,
+    "originalPrice": 14500,
+    "rating": 4.9,
+    "reviewsCount": 72,
+    "soldCount": "390+",
+    "badge": "Moss Green IQOS",
+    "features": [
+      {
+        "text": "Moss Green Body",
+        "icon": "leaf"
+      },
+      {
+        "text": "20 Consecutive Uses",
+        "icon": "battery"
+      },
+      {
+        "text": "Bladeless Induction",
+        "icon": "diamond"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order original IQOS ILUMA i One Moss Green Edition in Delhi. Sleek anodized moss green chassis with bladeless TEREA heating and zero ash or cleaning.",
+    "productDetails": [
+      "100% Authentic factory-sealed IQOS ILUMA i One Moss Green",
+      "Compact pocket-friendly all-in-one device",
+      "Same-hour courier across Delhi NCR"
+    ],
+    "flavors": [
+      "Moss Green"
+    ],
+    "specifications": {
+      "Brand": "IQOS",
+      "Model": "ILUMA i One",
+      "Color": "Moss Green",
+      "Compatibility": "TEREA Sticks"
+    },
+    "inStock": true,
+    "image": "/products/17.png"
+  },
+  {
+    "id": "p-pro-tube-60w-refillable-vape-pen",
+    "slug": "pro-tube-60w-refillable-vape-pen-kit",
+    "name": "Pro Tube 60W Refillable Vape Pen Kit",
+    "subtitle": "60W Output | Refillable Sub-Ohm Tank | High Vapor",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "PRO TUBE",
+    "category": "pod-systems",
+    "price": 4999,
+    "originalPrice": 5999,
+    "rating": 4.8,
+    "reviewsCount": 88,
+    "soldCount": "420+",
+    "badge": "60W Power Kit",
+    "features": [
+      {
+        "text": "60W High Output",
+        "icon": "battery"
+      },
+      {
+        "text": "Refillable Tank",
+        "icon": "diamond"
+      },
+      {
+        "text": "Rich Cloud Density",
+        "icon": "cloud"
+      },
+      {
+        "text": "Type-C Fast Charge",
+        "icon": "leaf"
+      }
+    ],
+    "description": "Buy Pro Tube 60W Refillable Vape Pen Kit in Delhi. Heavy-duty 60W cylindrical vape mod kit built for rich flavor and dense vapor clouds with refillable mesh coils.",
+    "productDetails": [
+      "100% Authentic Pro Tube 60W Refillable Kit in sealed retail box",
+      "Compatible with both freebase e-liquids and nicotine salts",
+      "30–60 min express doorstep delivery across Delhi"
+    ],
+    "flavors": [
+      "Matte Black",
+      "Gunmetal"
+    ],
+    "specifications": {
+      "Output Power": "Up to 60W",
+      "Type": "Refillable Vape Pen Kit",
+      "Charging": "Type-C"
+    },
+    "inStock": true,
+    "image": "/products/18.png"
+  },
+  {
+    "id": "p-vgod-cubano-black-60w-kit-nic-salt",
+    "slug": "vgod-cubano-black-tobacco-60w-kit-nic-salt-30ml",
+    "name": "VGOD Cubano Black Tobacco 60W Kit + Nic Salt 30ml",
+    "subtitle": "Complete Combo Kit | 60W Device + Authentic VGOD 30ml Bottle",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "VGOD",
+    "category": "pod-systems",
+    "price": 3000,
+    "originalPrice": 3600,
+    "rating": 4.9,
+    "reviewsCount": 154,
+    "soldCount": "980+",
+    "badge": "Value Combo Kit",
+    "features": [
+      {
+        "text": "60W Kit + 30ml Salt",
+        "icon": "diamond"
+      },
+      {
+        "text": "Cubano Black Tobacco",
+        "icon": "leaf"
+      },
+      {
+        "text": "Rechargeable Battery",
+        "icon": "battery"
+      },
+      {
+        "text": "Ready to Vape Combo",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Order VGOD Cubano Black Tobacco 60W Kit + Nic Salt 30ml Combo in Delhi. Includes a 60W refillable pod/pen kit paired with a sealed 30ml bottle of California's famous VGOD Cubano Black.",
+    "productDetails": [
+      "Complete starter bundle: 60W device + 30ml VGOD Cubano Black Nic Salt",
+      "Rich aged cigar tobacco blended with smooth creamy custard notes",
+      "100% Authentic imported VGOD seal with express 30–60 min Delhi delivery"
+    ],
+    "flavors": [
+      "Cubano Black Tobacco"
+    ],
+    "specifications": {
+      "Brand": "VGOD",
+      "Included": "60W Kit + 30ml Nic Salt",
+      "Flavor": "Cubano Black Tobacco"
+    },
+    "inStock": true,
+    "image": "/products/19.png"
+  },
+  {
+    "id": "p-vgod-cubano-black-50w-ice-kit-nic-salt",
+    "slug": "vgod-cubano-black-tobacco-50w-ice-kit-nic-salt-30ml",
+    "name": "VGOD Cubano Black Tobacco 50W Ice Kit + Nic Salt 30ml",
+    "subtitle": "Complete Ice Combo | 50W Device + VGOD 30ml Bottle",
+    "storeLocation": "Vape Shop Delhi",
+    "brand": "VGOD",
+    "category": "pod-systems",
+    "price": 3000,
+    "originalPrice": 3600,
+    "rating": 4.9,
+    "reviewsCount": 132,
+    "soldCount": "840+",
+    "badge": "Ice Combo Kit",
+    "features": [
+      {
+        "text": "50W Kit + 30ml Salt",
+        "icon": "diamond"
+      },
+      {
+        "text": "Cubano Black Ice",
+        "icon": "leaf"
+      },
+      {
+        "text": "Type-C Rechargeable",
+        "icon": "battery"
+      },
+      {
+        "text": "Complete Value Bundle",
+        "icon": "cloud"
+      }
+    ],
+    "description": "Buy VGOD Cubano Black Tobacco 50W Ice Kit + Nic Salt 30ml in Delhi. Smooth bold tobacco with a crisp menthol twist paired with a sleek 50W refillable device.",
+    "productDetails": [
+      "Complete combo: 50W device + original 30ml VGOD Nic Salt bottle",
+      "Smooth throat hit ideal for ex-smokers in Delhi",
+      "Discreet 30–60 min express delivery across Delhi NCR"
+    ],
+    "flavors": [
+      "Cubano Black Ice"
+    ],
+    "specifications": {
+      "Brand": "VGOD",
+      "Included": "50W Kit + 30ml Nic Salt",
+      "Flavor": "Cubano Black Ice"
+    },
+    "inStock": true,
+    "image": "/products/20.png"
   },
 ];
 
