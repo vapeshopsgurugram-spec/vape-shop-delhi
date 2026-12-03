@@ -35,7 +35,7 @@ export async function generateMetadata({
       "YUZU 15000 puffs mango",
       "Rechargeable disposable vape",
       "Same day disposable vape delivery",
-      "Cash on delivery disposable vape Delhi",
+      "Doorstep UPI disposable vape Delhi",
       "Late night vape delivery South Delhi",
       "Best disposable vape store Delhi",
     ],
@@ -243,7 +243,7 @@ export default async function CategoryPage({
               Shop 100% factory-sealed, verified <strong>{currentCat.name}</strong> with anti-counterfeit QR security codes.
               Enjoy guaranteed 30–60 minute instant doorstep courier across <strong>South Delhi (Saket, Hauz Khas, GK)</strong>,
               <strong>Central Delhi (Connaught Place)</strong>, <strong>West Delhi (Dwarka)</strong>, and
-              all Delhi localities with Cash on Delivery (COD) and UPI.
+              all Delhi localities with Doorstep UPI & Express Delivery.
             </p>
             <div className="flex flex-wrap gap-2 pt-1 text-xs">
               <span className="px-3 py-1 rounded-lg bg-orange-50 text-orange-700 font-bold border border-orange-200">
@@ -253,7 +253,7 @@ export default async function CategoryPage({
                 🛡️ 100% Genuine Sealed Stock
               </span>
               <span className="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 font-bold border border-slate-200">
-                💵 Cash on Delivery (COD) &amp; UPI
+                💵 Doorstep UPI &amp; Express Delivery
               </span>
             </div>
           </div>

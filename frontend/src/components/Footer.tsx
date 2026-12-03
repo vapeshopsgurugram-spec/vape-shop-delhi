@@ -236,7 +236,7 @@ export default function Footer() {
               DELHI NCR EXPRESS DELIVERY DIRECTORY ({LOCALITIES.length} LOCALITIES):
             </span>
             <span className="text-[11px] text-slate-500">
-              Cash on Delivery (COD) &amp; Doorstep UPI across all zones
+              Doorstep UPI &amp; Express Delivery across all zones
             </span>
           </div>
           <div className="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto pr-1 scrollbar-thin scrollbar-thumb-slate-800">

@@ -51,7 +51,7 @@ export default function CartDrawer() {
       `💰 *Subtotal:* ₹${subtotal.toLocaleString("en-IN")}\n` +
       `🚚 *Delivery:* ${isFreeDelivery ? "FREE (30-60 Min Express)" : `₹${deliveryFee}`}\n` +
       `💵 *Grand Total:* ₹${grandTotal.toLocaleString("en-IN")}\n` +
-      `💳 *Payment:* Cash on Delivery (COD) / UPI on Delivery\n` +
+      `💳 *Payment:* Doorstep UPI / UPI on Delivery\n` +
       `━━━━━━━━━━━━━━━━━━━━\n` +
       `📍 *Customer Delivery Details:*\n` +
       `• Name:\n` +
@@ -275,7 +275,7 @@ export default function CartDrawer() {
               </button>
 
               <p className="text-[11px] text-center text-slate-500 font-medium">
-                ⚡ Cash on Delivery / UPI on Delivery • Express Delhi Dispatch
+                ⚡ Doorstep UPI / UPI on Delivery • Express Delhi Dispatch
               </p>
             </div>
           )}

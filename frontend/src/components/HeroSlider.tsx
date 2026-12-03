@@ -27,9 +27,9 @@ const SLIDES = [
     id: 3,
     image: "/banners/delhi-vape-banner-3.webp",
     mobileImage: "/banners/delhi-vape-mobile-3.webp",
-    alt: "Buy genuine vapes and pod kits with cash on delivery in Delhi",
+    alt: "Buy genuine vapes and pod kits with Doorstep UPI in Delhi",
     title: "Wide Range of Pods & Liquids",
-    subtitle: "Doorstep Cash on Delivery & UPI Accepted Across Delhi",
+    subtitle: "Doorstep Doorstep UPI & UPI Accepted Across Delhi",
   },
 ];
 

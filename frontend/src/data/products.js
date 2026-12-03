@@ -59,7 +59,7 @@ export const PRODUCTS = [
       "Advanced dual mesh coil setup engineered to prevent dry hits and preserve pure flavor saturation",
       "Integrated 650mAh high-drain battery with Type-C rapid charging port for zero downtime",
       "Pocket-friendly matte finish with contrasting pastel colors and ergonomic draw mouthpiece",
-      "Guaranteed 30 to 60-minute express courier delivery across South Delhi, Central Delhi, West Delhi, and NCR with Cash on Delivery (COD)",
+      "Guaranteed 30 to 60-minute express courier delivery across South Delhi, Central Delhi, West Delhi, and NCR with Doorstep UPI",
     ],
     flavors: [
       "Blue Razz Ice",
@@ -120,7 +120,7 @@ export const PRODUCTS = [
       "Massive 80,000 puff reservoir delivering weeks of uninterrupted premium vaping enjoyment",
       "Patented Ice Airflow Control dial allowing real-time adjustment of cooling level and vapor density",
       "Illuminated futuristic body equipped with smart LED indicators for battery life and e-juice status",
-      "Express 30–60 min courier dispatch across Connaught Place, Saket, Hauz Khas, Dwarka, and Rohini with COD & UPI",
+      "Express 30–60 min courier dispatch across Connaught Place, Saket, Hauz Khas, Dwarka, and Rohini with UPI & Express Delivery",
     ],
     flavors: [
       "Strawberry Ice",
@@ -180,7 +180,7 @@ export const PRODUCTS = [
       "Smart HD digital screen displaying precise battery percentage and real-time juice volume",
       "Dual mesh coil heating core ensuring intense flavor extraction with zero spitback or burnt taste",
       "Durable 650mAh rechargeable battery cell with fast Type-C charging support",
-      "Doorstep 30–60 min delivery in South Delhi, Central Delhi, West Delhi & Gurgaon border with COD",
+      "Doorstep 30–60 min delivery in South Delhi, Central Delhi, West Delhi & Gurgaon border with Doorstep UPI",
     ],
     flavors: [
       "Double Apple",
@@ -239,7 +239,7 @@ export const PRODUCTS = [
       "Pack contains 3 individually sealed replacement pods in factory blister packaging",
       "Integrated micro-mesh coils providing crisp flavor reproduction and extended pod longevity",
       "Universal fit for Geekvape Sonder Q, Wenax Q, Aegis Q (AQ), and Digi-Q pod kits",
-      "Express 30–60 minute courier delivery across South Delhi, Dwarka, CP, and Rohini with COD",
+      "Express 30–60 minute courier delivery across South Delhi, Dwarka, CP, and Rohini with Doorstep UPI",
     ],
     flavors: [
       "0.6Ω Mesh Pod (18-25W - RDL)",
@@ -291,7 +291,7 @@ export const PRODUCTS = [
       "Ice King sub-zero chilling profile bringing top-tier disposable taste to refillable pods",
       "Perfect 50VG / 50PG viscosity formulated for smooth wicking without coil flooding or leaks",
       "Safety-sealed 30ml Chubby Gorilla bottle with child-proof locking cap",
-      "Same-day express delivery in Delhi NCR with Cash on Delivery (COD) and UPI options",
+      "Same-day express delivery in Delhi NCR with Doorstep UPI & Express Delivery options",
     ],
     flavors: [
       "Iced Mint",
@@ -351,7 +351,7 @@ export const PRODUCTS = [
       "Giant 40,000 puff capacity engineered for an authentic cloud-dense DTL shisha experience",
       "Specialized dual mesh coil providing voluminous vapor and world-famous Two Apple flavor",
       "Smart digital display screen indicating precise battery charge and remaining e-liquid %",
-      "Express 30–60 min doorstep delivery with Cash on Delivery (COD) across all Delhi zones",
+      "Express 30–60 min doorstep delivery with Doorstep UPI across all Delhi zones",
     ],
     flavors: [
       "Mango Pineapple",
@@ -413,7 +413,7 @@ export const PRODUCTS = [
       "Dual wattage performance toggle: 25K Boost Mode for thick clouds / 50K Regular Mode for longevity",
       "Heavy-duty 800mAh rechargeable lithium cell supporting rapid Type-C charging",
       "Transparent cybernetic shell design featuring real-time battery and juice percentage display",
-      "Prompt 30–60 minute courier delivery in Delhi with doorstep Cash on Delivery and UPI",
+      "Prompt 30–60 minute courier delivery in Delhi with doorstep Doorstep UPI and UPI",
     ],
     flavors: [
       "Blue Rancher",
@@ -478,7 +478,7 @@ export const PRODUCTS = [
       "Record-setting 70,000 puff output equipped with modular transparent viewing cartridges",
       "FullView clear reservoir ensuring you never suffer a surprise dry hit",
       "Starry-sky illumination battery body with intelligent Type-C fast charging system",
-      "Rapid 30 to 60-min express courier delivery across South Delhi, Central Delhi & NCR with COD",
+      "Rapid 30 to 60-min express courier delivery across South Delhi, Central Delhi & NCR with Doorstep UPI",
     ],
     flavors: [
       "Miami Mint",
@@ -538,7 +538,7 @@ export const PRODUCTS = [
       "Robust 40W adjustable power output with SMART and RBA firing modes",
       "Built-in 1500mAh rechargeable lithium battery with fast Type-C charging port",
       "Stepless 360° rotational airflow dial for seamless draw resistance customization",
-      "Prompt 30 to 60-min delivery to Connaught Place, Saket, Hauz Khas, Dwarka & Rohini with COD",
+      "Prompt 30 to 60-min delivery to Connaught Place, Saket, Hauz Khas, Dwarka & Rohini with Doorstep UPI",
     ],
     flavors: [
       "Modern Blue (Leather)",
@@ -595,7 +595,7 @@ export const PRODUCTS = [
       "World-famous award-winning mango and citrus formulations with signature subtle mint cooling",
       "Optimized 50VG / 50PG ratio delivering quick coil wicking and leak-free performance",
       "Authentic 30ML chubby squeeze bottle with tamper-proof seal and narrow dropper tip",
-      "Express 30–60 min doorstep courier dispatch in Delhi with Cash on Delivery (COD) and UPI",
+      "Express 30–60 min doorstep courier dispatch in Delhi with Doorstep UPI & Express Delivery",
     ],
     flavors: [
       "Mango Cush Man",
@@ -656,7 +656,7 @@ export const PRODUCTS = [
       "Complete set: 1x JUUL Rechargeable Device, 1x Magnetic USB Charger, 4x Pre-filled Pods (50mg)",
       "Zero buttons, switches, or complicated settings; simply insert a pod and inhale",
       "Discreet pocket size ideal for working professionals and frequent commuters in Delhi",
-      "Instant 30–60 minute courier delivery across South Delhi, Central Delhi, and NCR with COD",
+      "Instant 30–60 minute courier delivery across South Delhi, Central Delhi, and NCR with Doorstep UPI",
     ],
     flavors: [
       "Slate Grey (Includes 4 Pods)",
@@ -710,7 +710,7 @@ export const PRODUCTS = [
       "Massive 50,000 puff reservoir engineered for weeks of dependable daily usage",
       "Futuristic circular smart display monitoring live battery percentage and output",
       "High-efficiency mesh coil delivering rich, flavorful vapor without harshness",
-      "Same-day express delivery across Delhi (Saket, Dwarka, CP, Rohini, Aerocity) with COD",
+      "Same-day express delivery across Delhi (Saket, Dwarka, CP, Rohini, Aerocity) with Doorstep UPI",
     ],
     flavors: [
       "Watermelon Bubblegum",
@@ -768,7 +768,7 @@ export const PRODUCTS = [
       "Up to 30W customizable power with smart coil resistance detection to prevent accidental burns",
       "Proprietary COREX 3.0 morph-mesh cotton structure delivering richer flavor reproduction",
       "Integrated 1300mAh high-density battery supporting 2A fast Type-C charging (full in 30 mins)",
-      "Express 30–60 min courier delivery across South Delhi, Central Delhi & NCR with Cash on Delivery",
+      "Express 30–60 min courier delivery across South Delhi, Central Delhi & NCR with Doorstep UPI",
     ],
     flavors: [
       "Champagne Gold",
@@ -826,7 +826,7 @@ export const PRODUCTS = [
       "Up to 30,000 puffs featuring three customizable output modes: Normal, Plus, and Max",
       "Adjustable nicotine throat-hit intensity switch for personalized satisfaction",
       "High-contrast smart screen showing live battery life and e-liquid percentage",
-      "Doorstep 30–60 min delivery in South Delhi, Central Delhi, West Delhi & NCR with COD",
+      "Doorstep 30–60 min delivery in South Delhi, Central Delhi, West Delhi & NCR with Doorstep UPI",
     ],
     flavors: [
       "Peach Ice",
@@ -885,7 +885,7 @@ export const PRODUCTS = [
       "Patented Pro-FOCS flavor testing technology restoring authentic e-liquid taste",
       "Clear e-juice check window allowing instant inspection of remaining liquid",
       "Dual firing options: Inhale draw-activated or intuitive ergonomic fire button",
-      "Prompt 30 to 60-min express courier delivery across South Delhi, CP, Dwarka & Rohini with COD",
+      "Prompt 30 to 60-min express courier delivery across South Delhi, CP, Dwarka & Rohini with Doorstep UPI",
     ],
     flavors: [
       "Black",
@@ -942,7 +942,7 @@ export const PRODUCTS = [
       "Dual Flavor Switch: Simply twist the mouthpiece to rotate between 2 complementary flavors",
       "Immense 50,000 puff capacity engineered for over a month of continuous vaping",
       "Smart digital screen presenting live power percentage and active flavor mode",
-      "Fast 30–60 min doorstep courier delivery in Delhi NCR with Cash on Delivery (COD)",
+      "Fast 30–60 min doorstep courier delivery in Delhi NCR with Doorstep UPI",
     ],
     flavors: [
       "Mr Blue / Blueberry",
@@ -1000,7 +1000,7 @@ export const PRODUCTS = [
       "Generous 18,000 puff capacity with high-grade pre-filled nicotine salt e-liquid",
       "Vibrant HD smart screen displaying accurate battery and liquid gauges in real time",
       "Precision-engineered mesh heating coil with organic cotton wick for crisp flavor",
-      "Express 30 to 60-min delivery across South Delhi, Central Delhi, West Delhi & NCR with COD",
+      "Express 30 to 60-min delivery across South Delhi, Central Delhi, West Delhi & NCR with Doorstep UPI",
     ],
     flavors: [
       "Strawberry Watermelon",
@@ -1063,7 +1063,7 @@ export const PRODUCTS = [
       "Premium Black Gold embossed metallic finish for a refined executive aesthetic",
       "Side-mounted smart curved LED display showcasing real-time battery and juice metrics",
       "Dual mesh coil platform producing instant vapor response with saturated taste",
-      "Prompt 30 to 60-min delivery across Connaught Place, Saket, Hauz Khas & NCR with COD",
+      "Prompt 30 to 60-min delivery across Connaught Place, Saket, Hauz Khas & NCR with Doorstep UPI",
     ],
     flavors: [
       "Coffee",
@@ -1124,7 +1124,7 @@ export const PRODUCTS = [
       "Revolutionary Triple Mesh Coil design providing unbeatable flavor depth and heat distribution",
       "3 User-selectable power modes: Eco (smooth), Normal (balanced), Turbo (intense clouds)",
       "High-resolution digital screen displaying live power, mode, and juice reserves",
-      "Express 30–60 min courier delivery in Delhi with Cash on Delivery (COD) and UPI",
+      "Express 30–60 min courier delivery in Delhi with Doorstep UPI & Express Delivery",
     ],
     flavors: [
       "Strawberry Ice",
@@ -1191,7 +1191,7 @@ export const PRODUCTS = [
       "Dual Performance Modes: 20,000 Smooth Puffs (flavor focus) / 14,000 Turbo Puffs (cloud focus)",
       "Animated digital HD display presenting real-time battery status and e-juice level",
       "Dual mesh coil heating core for rapid firing and zero spitback",
-      "Doorstep 30–60 min delivery in South Delhi, Central Delhi, Dwarka & Rohini with COD",
+      "Doorstep 30–60 min delivery in South Delhi, Central Delhi, Dwarka & Rohini with Doorstep UPI",
     ],
     flavors: [
       "Blueberry Ice",
@@ -1249,7 +1249,7 @@ export const PRODUCTS = [
       "Ultra-large 40,000 puff capacity designed for weeks of uninterrupted satisfaction",
       "3 Adjustable output levels: Eco (battery saver), Normal (balanced), and Boost (max vapor)",
       "High-contrast smart screen indicating real-time juice volume, battery level, and active mode",
-      "Prompt 30 to 60-min delivery across South Delhi, Central Delhi, West Delhi & NCR with COD",
+      "Prompt 30 to 60-min delivery across South Delhi, Central Delhi, West Delhi & NCR with Doorstep UPI",
     ],
     flavors: [
       "Strawberry Watermelon",
@@ -1305,7 +1305,7 @@ export const PRODUCTS = [
       "Substantial 1100mAh battery providing all-day power with LED battery life indicator button",
       "Spacious 3ml refillable pod featuring duck-billed ergonomic mouthpiece",
       "Includes 2 coils: 0.6Ω Mesh (for thick vapor) and 1.4Ω Regular (for tight MTL nicotine draw)",
-      "Express 30–60 min courier delivery across South Delhi, Connaught Place, Dwarka & Rohini with COD",
+      "Express 30–60 min courier delivery across South Delhi, Connaught Place, Dwarka & Rohini with Doorstep UPI",
     ],
     flavors: [
       "Blue Green Resin",
@@ -1362,7 +1362,7 @@ export const PRODUCTS = [
       "Up to 10,000 smooth puffs powered by revolutionary Quaq mesh heating technology",
       "Digital smart screen presenting real-time battery percentage and e-liquid level",
       "Intelligent dry-burn sensor preventing harsh hits when e-liquid runs low",
-      "Guaranteed 30 to 60-min express courier delivery in Delhi NCR with Cash on Delivery (COD)",
+      "Guaranteed 30 to 60-min express courier delivery in Delhi NCR with Doorstep UPI",
     ],
     flavors: [
       "Strawberry Ice",
@@ -1425,7 +1425,7 @@ export const PRODUCTS = [
       "Up to 13,000 flavorful puffs with pre-filled premium nicotine salt e-liquid",
       "Dual mesh coil technology providing consistent vapor density and zero leakage",
       "Smart digital indicator screen showing real-time battery and e-juice reserves",
-      "Express 30 to 60-min delivery across South Delhi, Central Delhi & NCR with Cash on Delivery",
+      "Express 30 to 60-min delivery across South Delhi, Central Delhi & NCR with Doorstep UPI",
     ],
     flavors: [
       "Peach Lychee Blackcurrant",
@@ -1484,7 +1484,7 @@ export const PRODUCTS = [
       "Stunning Black Gold luxury metallic design crafted for executive appeal",
       "Dual mesh coil heating system producing smooth, saturated flavor notes",
       "Smart digital display screen indicating precise battery and liquid percentages",
-      "Fast 30 to 60-min doorstep delivery across South Delhi, CP, Dwarka & Rohini with COD",
+      "Fast 30 to 60-min doorstep delivery across South Delhi, CP, Dwarka & Rohini with Doorstep UPI",
     ],
     flavors: [
       "Strawberry Cake",
@@ -1535,7 +1535,7 @@ export const PRODUCTS = [
       "Clean, invigorating Mint Menthol formulation providing an icy, crisp throat hit",
       "Built-in digital display screen showing remaining battery and e-liquid levels",
       "650mAh rechargeable battery cell with fast Type-C charging port",
-      "Instant 30 to 60-min courier delivery across South Delhi, Central Delhi & NCR with Cash on Delivery",
+      "Instant 30 to 60-min courier delivery across South Delhi, Central Delhi & NCR with Doorstep UPI",
     ],
     flavors: ["Mint Menthol", "Cool Mint", "Spearmint Ice", "Watermelon Ice"],
     specifications: {
@@ -1582,7 +1582,7 @@ export const PRODUCTS = [
       "Massive 40,000 puffs ultra-capacity reservoir for weeks of smooth vaping",
       "Customizable airflow control switch for personalized draw tightness and cloud density",
       "Rechargeable battery core with fast Type-C charging port for uninterrupted sessions",
-      "Discreet plain-box packaging with 30–60 min doorstep delivery and Cash on Delivery in Delhi",
+      "Discreet plain-box packaging with 30–60 min doorstep delivery and Doorstep UPI in Delhi",
     ],
     flavors: ["Mixed Berries", "Watermelon Ice", "Grape Mint", "Mango Peach"],
     specifications: {

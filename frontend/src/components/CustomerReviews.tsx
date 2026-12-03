@@ -51,7 +51,7 @@ export const REVIEWS_DATA: ReviewItem[] = [
     product: "Yuoto Digi 15000 Puffs",
     rating: 5,
     comment:
-      "Living in Hauz Khas, finding authentic vapes without clones used to be tough. Vape Shop Delhi delivered in 30 mins flat with Cash on Delivery. Sealed packaging with genuine scratch code!",
+      "Living in Hauz Khas, finding authentic vapes without clones used to be tough. Vape Shop Delhi delivered in 30 mins flat with Doorstep UPI. Sealed packaging with genuine scratch code!",
     timeAgo: "2 days ago",
   },
   {
@@ -91,7 +91,7 @@ export const REVIEWS_DATA: ReviewItem[] = [
     product: "Arabisk 40K Puffs Disposable",
     rating: 5,
     comment:
-      "Very impressed with the prompt dispatch to North Delhi. Most stores take 2 days, but these guys delivered in 40 minutes with COD. Verified the hologram on the spot.",
+      "Very impressed with the prompt dispatch to North Delhi. Most stores take 2 days, but these guys delivered in 40 minutes with Doorstep UPI. Verified the hologram on the spot.",
     timeAgo: "4 days ago",
   },
   {
@@ -131,7 +131,7 @@ export const REVIEWS_DATA: ReviewItem[] = [
     product: "Yuoto Thanos 5000 Puffs",
     rating: 5,
     comment:
-      "Yuoto Thanos has been my go-to for months. Original QR code verified on first scan. Delivered to Rajouri Garden in 25 mins without any advance payment hassle.",
+      "Yuoto Thanos has been my go-to for months. Original QR code verified on first scan. Delivered to Rajouri Garden in 25 mins without any hassle.",
     timeAgo: "6 days ago",
   },
   {
@@ -222,66 +222,62 @@ export default function CustomerReviews() {
   const displayedReviews = showAll ? REVIEWS_DATA : REVIEWS_DATA.slice(0, 6);
 
   return (
-    <section className="w-full rounded-[28px] sm:rounded-[36px] bg-slate-950 border border-slate-800/80 p-6 sm:p-10 lg:p-12 text-white shadow-2xl relative overflow-hidden">
-      {/* Ambient background glows */}
-      <div className="absolute -top-24 -left-24 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-orange-500/10 rounded-full blur-3xl pointer-events-none" />
-
+    <section className="w-full rounded-[28px] sm:rounded-[36px] bg-white border border-orange-100 p-6 sm:p-10 lg:p-12 text-slate-900 shadow-xs relative overflow-hidden">
       <div className="relative z-10 space-y-8">
-        {/* Header Section matching User Screenshot */}
+        {/* Header Section matching Light Template Screenshot */}
         <div className="text-center space-y-3 max-w-2xl mx-auto">
-          <span className="text-[11px] sm:text-xs font-black uppercase tracking-[0.25em] text-emerald-400 block">
+          <span className="text-[11px] sm:text-xs font-black uppercase tracking-[0.22em] text-orange-600 block">
             REVIEWS
           </span>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight">
+          <h2 className="text-2xl sm:text-4xl font-black tracking-tight text-slate-900 leading-tight">
             Loved across Delhi NCR
           </h2>
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs sm:text-sm font-semibold shadow-inner">
-            <div className="flex items-center gap-1 text-emerald-400">
+          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-orange-50/70 border border-orange-200/80 text-xs sm:text-sm font-semibold shadow-2xs">
+            <div className="flex items-center gap-0.5 text-orange-500">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-4 h-4 fill-emerald-400 text-emerald-400" />
+                <Star key={i} className="w-4 h-4 fill-orange-500 text-orange-500" />
               ))}
             </div>
-            <span className="font-bold text-white">5.0</span>
-            <span className="text-slate-500">•</span>
-            <span className="text-slate-300">20 verified customer reviews</span>
+            <span className="font-bold text-slate-900">5.0</span>
+            <span className="text-slate-400">•</span>
+            <span className="text-slate-600">20 verified customer reviews</span>
           </div>
         </div>
 
-        {/* 20 Reviews Grid (3 columns on desktop, 2 on tablet, 1 on mobile) */}
+        {/* Light Theme Review Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
           {displayedReviews.map((review) => (
             <div
               key={review.id}
-              className="group p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#0f172a]/95 hover:bg-[#1e293b]/90 border border-slate-800/90 hover:border-emerald-500/40 shadow-lg hover:shadow-emerald-500/5 transition-all duration-300 flex flex-col justify-between space-y-4"
+              className="group p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-white hover:bg-orange-50/20 border border-slate-200/90 hover:border-orange-300 shadow-2xs hover:shadow-md transition-all duration-300 flex flex-col justify-between space-y-4"
             >
               {/* Top Row: Stars + Product Tag */}
               <div className="flex items-center justify-between gap-2">
-                <div className="flex items-center gap-1">
+                <div className="flex items-center gap-0.5">
                   {[...Array(review.rating)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-emerald-400 text-emerald-400" />
+                    <Star key={i} className="w-3.5 h-3.5 fill-orange-500 text-orange-500" />
                   ))}
                 </div>
-                <span className="text-[11px] font-medium text-slate-400 bg-slate-800/60 border border-slate-700/50 px-2 py-0.5 rounded-md truncate max-w-[160px]">
+                <span className="text-[11px] font-semibold text-slate-600 bg-slate-100 border border-slate-200/80 px-2.5 py-0.5 rounded-md truncate max-w-[160px]">
                   {review.product}
                 </span>
               </div>
 
               {/* Review Comment */}
-              <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
                 &ldquo;{review.comment}&rdquo;
               </p>
 
               {/* Bottom Row: Avatar + Name + Locality + TimeAgo */}
-              <div className="pt-3 border-t border-slate-800/80 flex items-center justify-between gap-2">
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-8 h-8 rounded-full bg-emerald-950/80 border border-emerald-500/30 text-emerald-400 font-bold text-xs flex items-center justify-center shrink-0">
+                  <div className="w-8 h-8 rounded-full bg-slate-900 text-white font-bold text-xs flex items-center justify-center shrink-0">
                     {review.author[0]}
                   </div>
                   <div className="min-w-0">
-                    <h4 className="text-xs sm:text-sm font-bold text-white flex items-center gap-1 leading-tight">
+                    <h4 className="text-xs sm:text-sm font-bold text-slate-900 flex items-center gap-1 leading-tight">
                       <span>{review.author}</span>
-                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
                     </h4>
                     <p className="text-[10px] sm:text-[11px] text-slate-400 truncate mt-0.5">
                       Verified Buyer • {review.location}
@@ -301,16 +297,16 @@ export default function CustomerReviews() {
           <button
             type="button"
             onClick={() => setShowAll(!showAll)}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-white font-bold text-xs sm:text-sm shadow-md hover:border-emerald-500/50 transition-all cursor-pointer active:scale-95"
+            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200 text-orange-700 font-bold text-xs sm:text-sm shadow-2xs transition-all cursor-pointer active:scale-95"
           >
-            <MessageSquare className="w-4 h-4 text-emerald-400" />
+            <MessageSquare className="w-4 h-4 text-orange-600" />
             <span>
               {showAll ? "Show Less Reviews" : `Show All 20 Verified Reviews (${REVIEWS_DATA.length})`}
             </span>
             {showAll ? (
-              <ChevronUp className="w-4 h-4 text-slate-400" />
+              <ChevronUp className="w-4 h-4 text-orange-600" />
             ) : (
-              <ChevronDown className="w-4 h-4 text-slate-400" />
+              <ChevronDown className="w-4 h-4 text-orange-600" />
             )}
           </button>
         </div>

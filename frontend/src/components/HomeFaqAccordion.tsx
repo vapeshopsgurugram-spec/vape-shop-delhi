@@ -22,7 +22,7 @@ export default function HomeFaqAccordion({ faqs }: { faqs: FaqItem[] }) {
           Frequently Asked Questions (FAQ)
         </h2>
         <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto">
-          Details regarding ordering, authentic products, Cash on Delivery (COD), and same-day delivery in Delhi NCR.
+          Details regarding ordering, authentic products, Doorstep UPI, and same-day delivery in Delhi NCR.
         </p>
       </div>
 

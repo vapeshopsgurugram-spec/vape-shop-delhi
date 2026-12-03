@@ -32,14 +32,14 @@ export async function generateMetadata({
     `Buy ${product.name} online Delhi`,
     `${product.brand} Delhi`,
     `${product.brand} vape store Delhi`,
-    `${product.name} cash on delivery Delhi`,
+    `${product.name} Doorstep UPI Delhi`,
     `${product.name} express delivery South Delhi`,
     ...(product.flavors || []).map((f: string) => `${product.name} ${f}`),
   ];
 
   return {
-    title: `${product.name} in Delhi (COD & 30m Delivery)`,
-    description: `Buy authentic ${product.name} in Delhi with factory scratch-off QR code. 30-60 min express delivery across Delhi NCR. Cash on Delivery available.`,
+    title: `${product.name} in Delhi (30m Express Delivery)`,
+    description: `Buy authentic ${product.name} in Delhi with factory scratch-off QR code. 30-60 min express delivery across Delhi NCR. Doorstep UPI available.`,
     keywords: productKeywords,
     openGraph: {
       title: `${product.name} - ₹${product.price.toLocaleString("en-IN")} | Vape Shop Delhi`,
@@ -145,11 +145,11 @@ export default async function ProductDetailPage({
     },
     {
       q: `How fast is delivery for ${product.name} in Delhi?`,
-      a: `We provide instant 30 to 60-minute express doorstep delivery across all areas of Delhi (South Delhi, Central Delhi, West Delhi, North Delhi, and East Delhi) with Cash on Delivery (COD) and UPI.`,
+      a: `We provide instant 30 to 60-minute express doorstep delivery across all areas of Delhi (South Delhi, Central Delhi, West Delhi, North Delhi, and East Delhi) with Doorstep UPI & Express Delivery.`,
     },
     {
-      q: `Can I order ${product.name} with Cash on Delivery (COD)?`,
-      a: `Yes! We accept Cash on Delivery (COD) as well as doorstep UPI (Google Pay, PhonePe, Paytm) across all locations in Delhi.`,
+      q: `Can I order ${product.name} with Doorstep UPI?`,
+      a: `Yes! We accept Doorstep UPI as well as doorstep UPI (Google Pay, PhonePe, Paytm) across all locations in Delhi.`,
     },
     ...(product.puffs
       ? [

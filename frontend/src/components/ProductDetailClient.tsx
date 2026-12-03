@@ -81,7 +81,7 @@ export default function ProductDetailClient({
     `🏷️ *Brand:* ${product.brand || "Authentic"}\n` +
     `🔢 *Quantity:* ${quantity}\n` +
     `💰 *Total Amount:* ₹${(product.price * quantity).toLocaleString("en-IN")}\n` +
-    `💵 *Payment Mode:* Cash on Delivery (COD) / UPI on Delivery\n` +
+    `💵 *Payment Mode:* Doorstep UPI / UPI on Delivery\n` +
     `━━━━━━━━━━━━━━━━━━━━\n` +
     `🔗 *Product Link:* ${productUrl}\n\n` +
     `📍 *Delivery Details:*\n` +
@@ -213,7 +213,7 @@ export default function ProductDetailClient({
               <div className="py-1.5 px-1 sm:py-2 sm:px-2 rounded-lg sm:rounded-xl bg-white border border-slate-200/70 flex flex-col items-center justify-center text-center">
                 <div className="flex items-center gap-1">
                   <Banknote className="w-3 h-3 text-amber-500 shrink-0" />
-                  <span className="text-[10px] font-semibold text-slate-800 leading-tight">COD / UPI</span>
+                  <span className="text-[10px] font-semibold text-slate-800 leading-tight">Doorstep UPI / UPI</span>
                 </div>
                 <span className="text-[8px] sm:text-[9px] text-slate-400 leading-tight mt-0.5">Doorstep Pay</span>
               </div>
@@ -279,7 +279,7 @@ export default function ProductDetailClient({
                 )}
               </div>
               <p className="text-[10px] sm:text-[11px] text-slate-500">
-                Inclusive of all taxes • Cash on Delivery &amp; UPI available across Delhi &amp; NCR.
+                Inclusive of all taxes • Doorstep UPI &amp; UPI available across Delhi &amp; NCR.
               </p>
             </div>
 
@@ -467,7 +467,7 @@ export default function ProductDetailClient({
               At <strong>{STORE_INFO.name}</strong>, we stock 100% factory-sealed, genuine units backed by official
               manufacturer anti-counterfeit scratch-off security codes. Whether you need express delivery to <strong>South Delhi (Saket, Greater Kailash, Hauz Khas, Vasant Kunj)</strong>,
               <strong>Central Delhi (Connaught Place, Karol Bagh)</strong>, <strong>West Delhi (Dwarka, Punjabi Bagh)</strong>, <strong>North Delhi (Rohini, Pitampura)</strong>, or anywhere in <strong>Delhi NCR (Noida, Gurgaon, Aerocity)</strong>,
-              our express courier service guarantees doorstep delivery within 30 to 60 minutes with Cash on Delivery (COD) and UPI.
+              our express courier service guarantees doorstep delivery within 30 to 60 minutes with Doorstep UPI & Express Delivery.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-1">
@@ -494,7 +494,7 @@ export default function ProductDetailClient({
                   <Truck className="w-4 h-4 text-amber-500 shrink-0" /> Discreet 30–60 Min Dispatch
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Shipped in discreet, unbranded tamper-evident packaging with zero product labels on the outside. Inspect your package upon arrival, then pay via Cash on Delivery or scan the rider&apos;s UPI QR code.
+                  Shipped in discreet, unbranded tamper-evident packaging with zero product labels on the outside. Inspect your package upon arrival, then pay via Doorstep UPI or scan the rider&apos;s UPI QR code.
                 </p>
               </div>
             </div>
@@ -560,7 +560,7 @@ export default function ProductDetailClient({
                 </span>
               </div>
               <p className="text-slate-600">
-                &quot;Smooth throat hit, authentic imported stock. Paid COD via UPI scanner upon doorstep inspection in Connaught Place.&quot;
+                &quot;Smooth throat hit, authentic imported stock. Paid Doorstep UPI via UPI scanner upon doorstep inspection in Connaught Place.&quot;
               </p>
               <span className="block text-[10px] text-slate-400">📍 Connaught Place, New Delhi</span>
             </div>
@@ -653,7 +653,7 @@ export default function ProductDetailClient({
                 ₹{product.price.toLocaleString("en-IN")}
               </span>
               <span className="text-[9px] text-emerald-600 font-semibold leading-tight mt-1">
-                COD • 30m Delhi
+                Doorstep UPI • 30m Delhi
               </span>
             </div>
 

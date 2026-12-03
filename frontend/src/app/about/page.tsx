@@ -61,8 +61,8 @@ const VALUES = [
   },
   {
     icon: Users,
-    title: "Cash on Delivery & UPI",
-    desc: "Pay only when your rider arrives at your doorstep. We support Cash on Delivery, GPay, PhonePe, and Paytm.",
+    title: "Doorstep UPI & UPI",
+    desc: "Pay only when your rider arrives at your doorstep. We support Doorstep UPI, GPay, PhonePe, and Paytm.",
   },
 ];
 
@@ -301,7 +301,7 @@ export default function AboutPage() {
               Ready to Order Authentic Vapes in Delhi?
             </h2>
             <p className="text-orange-100 text-xs sm:text-sm max-w-xl">
-              Enjoy free 30-60 minute delivery on orders above ₹1,500. Cash on Delivery and doorstep UPI available across Delhi NCR.
+              Enjoy free 30-60 minute delivery on orders above ₹1,500. Doorstep UPI and Express Delivery available across Delhi NCR.
             </p>
           </div>
           <div className="flex items-center gap-3 shrink-0">

@@ -30,7 +30,7 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "b-1",
     slug: "express-vape-delivery-delhi-ncr-guide",
     title: "Express 30-Minute Vape Delivery in Delhi: South Delhi, CP, Dwarka & Aerocity",
-    subtitle: "Complete Guide to Instant Doorstep Courier & Cash on Delivery (COD) Across Delhi NCR",
+    subtitle: "Complete Guide to Instant Doorstep Courier & Doorstep UPI Across Delhi NCR",
     excerpt: "Learn how our 30-60 minute instant courier network delivers 100% factory-sealed vapes, pods, and nic salts directly to your doorstep in South Delhi, Central Delhi, West Delhi, North Delhi, East Delhi, and Aerocity.",
     category: "Express Delivery",
     badge: "Delhi Delivery Guide",
@@ -44,7 +44,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Vape Store Connaught Place",
       "Vape Delivery South Delhi",
       "Late Night Vape Delivery Delhi",
-      "Cash on Delivery Vape Delhi",
+      "Express Vape Delivery Delhi",
       "Vape Shop South Extension",
       "Vape Delivery Dwarka Delhi",
       "Aerocity Vape Delivery",
@@ -65,9 +65,9 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "Payment Flexibility: Cash on Delivery (COD) & Doorstep UPI",
+        heading: "Payment Flexibility: Doorstep UPI & Express Delivery",
         paragraphs: [
-          "We offer total buying confidence with Cash on Delivery (COD) and Doorstep UPI (Google Pay, PhonePe, Paytm). You inspect the tamper-evident protective outer box first, verify the sealed anti-counterfeit QR code, and only then pay the delivery rider.",
+          "We offer total buying confidence with Doorstep UPI and Express Delivery (Google Pay, PhonePe, Paytm). You inspect the tamper-evident protective outer box first, verify the sealed anti-counterfeit QR code, and only then pay the delivery rider.",
           "Every order is shipped in 100% plain, discreet, bubble-wrapped packaging with zero external logos or product references, ensuring complete confidentiality for buyers living in family residences, apartment complexes, or university hostels.",
         ],
       },
@@ -316,9 +316,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "b-6",
     slug: "cash-on-delivery-vape-order-delhi-guide-safety-packaging",
-    title: "Cash on Delivery (COD) & Discreet Vape Delivery in Delhi: Complete Buyer Guide",
+    title: "Doorstep UPI & Discreet Vape Delivery in Delhi: Complete Buyer Guide",
     subtitle: "Doorstep UPI, Zero Prepayment Risk, and 100% Tamper-Proof Plain Box Delivery Across Delhi NCR",
-    excerpt: "Why Cash on Delivery and Doorstep UPI are the safest ways to purchase vapes online in Delhi. Complete details on discreet packaging, verification on delivery, and privacy protection.",
+    excerpt: "Why Doorstep UPI and Express Delivery are the safest ways to purchase vapes online in Delhi. Complete details on discreet packaging, verification on delivery, and privacy protection.",
     category: "Buyer Safety",
     badge: "Safe Ordering",
     date: "October 1, 2026",
@@ -326,8 +326,8 @@ export const BLOG_POSTS: BlogPost[] = [
     author: "Customer Support Team",
     image: "/banners/delhi-vape-banner-3.webp",
     keywords: [
-      "Cash on Delivery Vape Delhi",
-      "COD vape delivery Delhi NCR",
+      "Express Vape Delivery Delhi",
+      "Doorstep UPI vape delivery Delhi NCR",
       "Discreet packaging vape Delhi",
       "Doorstep UPI vape store",
       "Safe vape delivery South Delhi",
@@ -337,8 +337,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Why Prepaying on Unknown Vape Sites Is Risky",
         paragraphs: [
-          "Many online vape portals require full advance payment through obscure payment gateways or direct bank transfers, only for buyers to face delayed shipping, unresponsive customer care, or non-delivery. In contrast, Cash on Delivery (COD) eliminates 100% of the financial risk.",
-          "At Vape Shop Delhi, we believe customers should only pay once their package has arrived physically in their hands. That is why we offer seamless COD and Doorstep UPI across every PIN code in Delhi.",
+          "Many online vape portals require full advance payment through obscure payment gateways or direct bank transfers, only for buyers to face delayed shipping, unresponsive customer care, or non-delivery. In contrast, Doorstep UPI eliminates 100% of the financial risk.",
+          "At Vape Shop Delhi, we believe customers should only pay once their package has arrived physically in their hands. That is why we offer seamless Doorstep UPI and Doorstep UPI across every PIN code in Delhi.",
         ],
       },
       {
@@ -356,7 +356,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     faqs: [
       {
-        q: "Do I have to pay any advance deposit for Cash on Delivery?",
+        q: "Do I have to pay any advance deposit for Doorstep UPI?",
         a: "No advance payment is required for standard delivery across Delhi. You pay only upon inspecting your delivery package.",
       },
     ],
@@ -370,7 +370,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "vape-shop-near-me-delhi-hyperlocal-delivery-guide",
     title: "Vape Shop Near Me in Delhi: Locality-Wise Guide to 30-Min Fast Delivery",
     subtitle: "Instant Doorstep Vape Dispatch Across Saket, Connaught Place, Dwarka, Rohini & GK",
-    excerpt: "Searching for 'Vape Shop Near Me' in Delhi? Find out how our decentralized Delhi dispatch hubs deliver authentic vapes and pods to your exact neighborhood within 30 to 45 minutes with Cash on Delivery.",
+    excerpt: "Searching for 'Vape Shop Near Me' in Delhi? Find out how our decentralized Delhi dispatch hubs deliver authentic vapes and pods to your exact neighborhood within 30 to 45 minutes with Doorstep UPI.",
     category: "Local SEO",
     badge: "Near Me Guide",
     date: "November 18, 2026",
@@ -405,7 +405,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Why Ordering Online from Our Dispatch Hubs Beats Local Kiosks",
         paragraphs: [
-          "• Guaranteed Authenticity: Every box features the manufacturer's scratch-off QR verification code.\n• Temperature-Controlled Storage: Protects e-liquids and delicate lithium batteries from Delhi's extreme heat.\n• Cash on Delivery (COD) & UPI: Pay only after inspecting the sealed packaging at your doorstep.\n• Discreet Packaging: Plain, unmarked packaging guarantees total privacy with neighbors or family.",
+          "• Guaranteed Authenticity: Every box features the manufacturer's scratch-off QR verification code.\n• Temperature-Controlled Storage: Protects e-liquids and delicate lithium batteries from Delhi's extreme heat.\n• Doorstep UPI & Express Delivery: Pay only after inspecting the sealed packaging at your doorstep.\n• Discreet Packaging: Plain, unmarked packaging guarantees total privacy with neighbors or family.",
         ],
       },
     ],
@@ -416,7 +416,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "What is the delivery charge for South Delhi or Connaught Place?",
-        a: "We offer nominal express courier charges with fast same-hour delivery and zero advance payment required on Cash on Delivery orders.",
+        a: "We offer nominal express courier charges with fast same-hour delivery and zero advance payment required on Doorstep UPI orders.",
       },
       {
         q: "Can I order a vape delivered to my office or hotel in Aerocity?",
@@ -447,7 +447,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Vape price in Delhi 2026",
       "How to use disposable vape Delhi",
       "Nicotine salts 20mg vs 50mg",
-      "Buy vape online Delhi COD",
+      "Buy vape online Delhi Doorstep UPI",
       "Uwell Caliburn beginner vape",
     ],
     content: [
@@ -492,7 +492,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "vape-delivery-noida-gurgaon-delhi-ncr-cod",
     title: "Vape Delivery in Noida & Gurgaon: Same-Day Doorstep Courier Across Delhi NCR",
     subtitle: "Fast Doorstep Courier to Noida Sectors 18-137, DLF Cyber City, Golf Course Road & Ghaziabad",
-    excerpt: "Living in Noida or Gurgaon? Learn how Vape Shop Delhi delivers 100% authentic disposable vapes, refillable pod kits, and nic salts across NCR with fast same-day courier and Cash on Delivery.",
+    excerpt: "Living in Noida or Gurgaon? Learn how Vape Shop Delhi delivers 100% authentic disposable vapes, refillable pod kits, and nic salts across NCR with fast same-day courier and Doorstep UPI.",
     category: "NCR Delivery",
     badge: "NCR Coverage",
     date: "November 20, 2026",
@@ -506,7 +506,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Vape Shop Gurgaon",
       "Vape Delivery Gurgaon DLF Cyber City",
       "Vape Delivery Golf Course Road Gurgaon",
-      "Vape Delivery Delhi NCR Cash on Delivery",
+      "Vape Delivery Delhi NCR Doorstep UPI",
       "Same Day Vape Delivery Noida",
     ],
     content: [
@@ -526,7 +526,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Gurgaon (Gurugram) Delivery Sectors",
         paragraphs: [
-          "From our South Delhi hubs, dedicated express riders connect to:\n\n• DLF Phase 1, 2, 3, 4 & 5\n• Cyber Hub & DLF Cyber City corporate towers\n• Golf Course Road & Golf Course Extension Road\n• Sohna Road & MG Road residential condominiums\n\nEvery order is packed in plain discreet cartons and dispatched with Cash on Delivery (COD) and doorstep UPI payment options.",
+          "From our South Delhi hubs, dedicated express riders connect to:\n\n• DLF Phase 1, 2, 3, 4 & 5\n• Cyber Hub & DLF Cyber City corporate towers\n• Golf Course Road & Golf Course Extension Road\n• Sohna Road & MG Road residential condominiums\n\nEvery order is packed in plain discreet cartons and dispatched with Doorstep UPI and Express Delivery payment options.",
         ],
       },
     ],
@@ -536,8 +536,8 @@ export const BLOG_POSTS: BlogPost[] = [
         a: "Delivery to central Noida sectors takes approximately 30 to 45 minutes via our direct Mayur Vihar-Noida expressway link.",
       },
       {
-        q: "Can I pay COD for vape delivery in Gurgaon or Noida?",
-        a: "Yes! Cash on Delivery (COD) and doorstep UPI via Google Pay, PhonePe, and Paytm are available across all serviced locations in Noida and Gurgaon.",
+        q: "Can I pay Doorstep UPI for vape delivery in Gurgaon or Noida?",
+        a: "Yes! Doorstep UPI and Express Delivery via Google Pay, PhonePe, and Paytm are available across all serviced locations in Noida and Gurgaon.",
       },
     ],
     relatedLinks: [

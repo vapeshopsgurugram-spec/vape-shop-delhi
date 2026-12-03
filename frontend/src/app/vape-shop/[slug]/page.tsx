@@ -40,7 +40,7 @@ export async function generateMetadata({
   }
 
   const title = `Vape Shop in ${locality.name}, Delhi | 30-Min Delivery`;
-  const description = `Looking for a trusted vape shop in ${locality.name}? 100% authentic disposable vapes, pod kits & nic salts delivered to your doorstep in ${locality.name} (${locality.zone}) within ${locality.deliveryEta}. Cash on Delivery (COD) & UPI.`;
+  const description = `Looking for a trusted vape shop in ${locality.name}? 100% authentic disposable vapes, pod kits & nic salts delivered to your doorstep in ${locality.name} (${locality.zone}) within ${locality.deliveryEta}. Doorstep UPI & Express Delivery.`;
   const canonicalUrl = `${SITE_CONFIG.siteUrl}/vape-shop/${locality.slug}`;
 
   return {
@@ -173,8 +173,8 @@ export default async function LocalityPage({
       a: `Orders for ${locality.name} are dispatched immediately from our ${locality.dispatchHub}. Average delivery time is ${locality.deliveryEta}.`,
     },
     {
-      q: `Can I order vapes in ${locality.name} with Cash on Delivery (COD)?`,
-      a: `Yes! 100% of orders to ${locality.name} qualify for Cash on Delivery (COD) as well as Doorstep UPI (Google Pay, PhonePe, Paytm). You inspect your sealed parcel before paying.`,
+      q: `Can I order vapes in ${locality.name} with Doorstep UPI?`,
+      a: `Yes! 100% of orders to ${locality.name} qualify for Doorstep UPI as well as Doorstep UPI (Google Pay, PhonePe, Paytm). You inspect your sealed parcel before paying.`,
     },
     {
       q: `How do I verify the authenticity of a vape delivered in ${locality.name}?`,
@@ -336,7 +336,7 @@ export default async function LocalityPage({
 
               <div className="p-4 rounded-2xl bg-orange-50/40 border border-orange-100/80 space-y-1.5">
                 <CreditCard className="w-5 h-5 text-amber-500" />
-                <h3 className="font-bold text-slate-900 text-sm">Cash on Delivery &amp; Doorstep UPI</h3>
+                <h3 className="font-bold text-slate-900 text-sm">Doorstep UPI &amp; Doorstep UPI</h3>
                 <p className="text-slate-600 leading-relaxed">
                   Pay only once you inspect the sealed parcel at your door in {locality.name} using cash or Google Pay/PhonePe.
                 </p>

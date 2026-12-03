@@ -58,9 +58,9 @@ export default function TermsPage() {
               Doorstep delivery across South Delhi, Central Delhi, West Delhi, North Delhi, and East Delhi is dispatched immediately upon order confirmation. Delivery ETAs range from 30 to 60 minutes subject to weather and traffic conditions.
             </p>
 
-            <h2 className="text-base font-bold text-slate-900 pt-3">3. Payments &amp; Cash on Delivery (COD)</h2>
+            <h2 className="text-base font-bold text-slate-900 pt-3">3. Payments &amp; Doorstep UPI</h2>
             <p>
-              We support Cash on Delivery (COD) and doorstep UPI payments (GPay, PhonePe, Paytm). Payment must be made upon receipt of the sealed package.
+              We support Doorstep UPI and Express Delivery payments (GPay, PhonePe, Paytm). Payment must be made upon receipt of the sealed package.
             </p>
 
             <h2 className="text-base font-bold text-slate-900 pt-3">4. Returns &amp; Defective Items</h2>

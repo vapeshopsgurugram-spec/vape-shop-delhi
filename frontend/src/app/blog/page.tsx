@@ -77,7 +77,7 @@ export default function BlogIndexPage() {
             Vape Guides, Reviews &amp; Delhi Delivery Insights
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl leading-relaxed">
-            Everything you need to know about authentic devices, clone detection in Delhi markets, puff comparisons, popular flavor profiles, and 30–60 minute doorstep COD delivery across Delhi NCR.
+            Everything you need to know about authentic devices, clone detection in Delhi markets, puff comparisons, popular flavor profiles, and 30–60 minute doorstep Doorstep UPI delivery across Delhi NCR.
           </p>
         </div>
 

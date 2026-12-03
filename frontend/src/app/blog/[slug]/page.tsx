@@ -279,7 +279,7 @@ export default async function BlogPostPage({
                 <Zap className="w-4 h-4 text-orange-600 fill-orange-600" /> Order Online with Instant 30-Min Delivery in Delhi NCR
               </h3>
               <p className="text-xs text-slate-600">
-                100% Genuine disposable vapes and pod kits available with Cash on Delivery (COD) &amp; Doorstep UPI across Delhi.
+                100% Genuine disposable vapes and pod kits available with Doorstep UPI &amp; Express Delivery across Delhi.
               </p>
             </div>
             <div className="flex items-center gap-2.5 w-full sm:w-auto">

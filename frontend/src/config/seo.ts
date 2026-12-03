@@ -29,7 +29,7 @@ export const SITE_CONFIG = {
   defaultTitle: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
   titleTemplate: "%s | Vape Shop Delhi",
   defaultDescription:
-    "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Cash on Delivery (COD).",
+    "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Doorstep UPI.",
   themeColor: "#ea580c",
   openGraph: {
     type: "website",

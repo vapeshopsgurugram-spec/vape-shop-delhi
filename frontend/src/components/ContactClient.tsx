@@ -289,7 +289,7 @@ export default function ContactClient() {
               </div>
               <div className="p-3 rounded-2xl bg-orange-50/50 border border-orange-100 flex items-center gap-2">
                 <CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Cash on Delivery &amp; Doorstep UPI</span>
+                <span>Doorstep UPI &amp; Doorstep UPI</span>
               </div>
               <div className="p-3 rounded-2xl bg-orange-50/50 border border-orange-100 flex items-center gap-2">
                 <CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -357,7 +357,7 @@ export default function ContactClient() {
 
           <div className="pt-2 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
             <span>Free delivery on orders ₹1,500+</span>
-            <span className="font-bold text-orange-300">COD / UPI Accepted</span>
+            <span className="font-bold text-orange-300">Doorstep UPI / UPI Accepted</span>
           </div>
         </div>
       </div>

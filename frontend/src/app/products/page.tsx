@@ -117,7 +117,7 @@ export default function ProductsPage() {
 
           <div className="pt-2 border-t border-orange-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500">
             <span>⚡ All products are factory-sealed with verifiable scratch-off QR codes.</span>
-            <span className="font-semibold text-orange-600">30–60 Min Express Delivery across Delhi with COD &amp; UPI</span>
+            <span className="font-semibold text-orange-600">30–60 Min Express Delivery across Delhi with UPI &amp; Express Delivery</span>
           </div>
         </section>
       </div>

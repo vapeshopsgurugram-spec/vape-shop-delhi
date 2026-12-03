@@ -19,7 +19,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110017",
     landmarks: "Select Citywalk, DLF Avenue, Saket Metro, Max Hospital",
     dispatchHub: "South Delhi Saket Dispatch Station",
-    highlights: ["Express courier to all Saket blocks", "COD & Doorstep UPI available", "Scratch-off QR verification before unsealing"],
+    highlights: ["Express courier to all Saket blocks", "Doorstep UPI & Doorstep UPI available", "Scratch-off QR verification before unsealing"],
   },
   {
     slug: "hauz-khas",
@@ -29,7 +29,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110016",
     landmarks: "Hauz Khas Village, HKV Social, Deer Park, Aurobindo Market",
     dispatchHub: "South Delhi Saket Dispatch Station",
-    highlights: ["Fast cafe & residential delivery", "Factory sealed original vapes", "Cash on Delivery accepted"],
+    highlights: ["Fast cafe & residential delivery", "Factory sealed original vapes", "Doorstep UPI accepted"],
   },
   {
     slug: "greater-kailash-1",
@@ -59,7 +59,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110070",
     landmarks: "Ambience Mall, DLF Promenade, Sector A, B, C & D Pockets",
     dispatchHub: "Vasant Kunj & Aerocity Corridor Hub",
-    highlights: ["Delivery to all Vasant Kunj sectors & DDA flats", "Late night delivery fleet", "Full cash on delivery safety"],
+    highlights: ["Delivery to all Vasant Kunj sectors & DDA flats", "Late night delivery fleet", "Full Doorstep UPI safety"],
   },
   {
     slug: "vasant-vihar",
@@ -109,7 +109,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110049",
     landmarks: "South Ex 1 Market, Ring Road, Bengalee Club",
     dispatchHub: "South Extension & GK Express Link",
-    highlights: ["Direct dispatch from South Ex Hub", "15-minute express delivery", "COD available"],
+    highlights: ["Direct dispatch from South Ex Hub", "15-minute express delivery", "Doorstep UPI available"],
   },
   {
     slug: "south-extension-2",
@@ -129,7 +129,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110024",
     landmarks: "Central Market, Lajpat Nagar 1, 2, 3 & 4, Metro Station",
     dispatchHub: "South Extension & GK Express Link",
-    highlights: ["Doorstep courier across all 4 Lajpat Nagar phases", "Cash on Delivery", "Discreet unbranded packaging"],
+    highlights: ["Doorstep courier across all 4 Lajpat Nagar phases", "Doorstep UPI", "Discreet unbranded packaging"],
   },
   {
     slug: "gulmohar-park",
@@ -149,7 +149,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110019",
     landmarks: "Market 1, Market 2, Bipin Chandra Pal Bhavan",
     dispatchHub: "South Extension & GK Express Link",
-    highlights: ["Delivery across all CR Park blocks", "Doorstep UPI & COD", "Factory fresh products"],
+    highlights: ["Delivery across all CR Park blocks", "Doorstep UPI & Doorstep UPI", "Factory fresh products"],
   },
   {
     slug: "kalkaji",
@@ -169,7 +169,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110019",
     landmarks: "Tara Apartments, Nilgiri, Mandakini Enclave, DDA Flats",
     dispatchHub: "South Extension & GK Express Link",
-    highlights: ["Apartment complex doorstep delivery", "Discreet boxes", "Cash on delivery"],
+    highlights: ["Apartment complex doorstep delivery", "Discreet boxes", "Doorstep UPI"],
   },
   {
     slug: "new-friends-colony",
@@ -199,7 +199,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110076",
     landmarks: "Pockets A, B, C, D, E, Apollo Hospital, Mathura Road",
     dispatchHub: "South Extension & GK Express Link",
-    highlights: ["All pocket deliveries within 35 mins", "Factory scratch codes", "COD payment"],
+    highlights: ["All pocket deliveries within 35 mins", "Factory scratch codes", "Doorstep UPI payment"],
   },
   {
     slug: "sainik-farm",
@@ -229,7 +229,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110030",
     landmarks: "Qutub Minar, 1AQ, Ward 1 to 8, Mehrauli Bus Terminal",
     dispatchHub: "South Delhi Saket Dispatch Station",
-    highlights: ["Delivery across historic Mehrauli & Ward areas", "Authentic stock only", "COD accepted"],
+    highlights: ["Delivery across historic Mehrauli & Ward areas", "Authentic stock only", "Doorstep UPI accepted"],
   },
   {
     slug: "safdarjung-enclave",
@@ -249,7 +249,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110049",
     landmarks: "Ansal Plaza, HUDCO Place, Khel Gaon Marg",
     dispatchHub: "South Extension & GK Express Link",
-    highlights: ["Fast delivery to Ansal Plaza & HUDCO apartments", "Discreet packing", "COD available"],
+    highlights: ["Fast delivery to Ansal Plaza & HUDCO apartments", "Discreet packing", "Doorstep UPI available"],
   },
   {
     slug: "panchsheel-park",
@@ -271,7 +271,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110001",
     landmarks: "Inner Circle, Outer Circle, Janpath, Rajiv Chowk, Regal Building",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["Fastest 15-minute office delivery", "Full CP block coverage A to N", "COD & UPI accepted"],
+    highlights: ["Fastest 15-minute office delivery", "Full CP block coverage A to N", "UPI & Express Delivery accepted"],
   },
   {
     slug: "barakhamba-road",
@@ -291,7 +291,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110005",
     landmarks: "Ajmal Khan Road, Gaffar Market Link, Arya Samaj Road, Metro",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["100% Genuine alternative to clone markets", "Doorstep delivery", "Cash on Delivery"],
+    highlights: ["100% Genuine alternative to clone markets", "Doorstep delivery", "Doorstep UPI"],
   },
   {
     slug: "paharganj",
@@ -311,7 +311,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110008",
     landmarks: "East Patel Nagar Market, West Patel Nagar, South Patel Nagar",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["Serving East, West & South Patel Nagar", "Fast two-wheeler riders", "COD supported"],
+    highlights: ["Serving East, West & South Patel Nagar", "Fast two-wheeler riders", "Doorstep UPI supported"],
   },
   {
     slug: "rajendra-nagar",
@@ -321,7 +321,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110060",
     landmarks: "Old Rajendra Nagar (ORN), Shankar Road, Sir Ganga Ram Hospital",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["Coaching hub express delivery for students", "Genuine products", "Cash on delivery"],
+    highlights: ["Coaching hub express delivery for students", "Genuine products", "Doorstep UPI"],
   },
   {
     slug: "chanakyapuri",
@@ -361,7 +361,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110002",
     landmarks: "Ansari Road, Delhi Gate, Golcha Cinema",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["Old Delhi perimeter courier", "Sealed authentic devices", "COD accepted"],
+    highlights: ["Old Delhi perimeter courier", "Sealed authentic devices", "Doorstep UPI accepted"],
   },
   {
     slug: "chandni-chowk",
@@ -381,7 +381,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110054",
     landmarks: "Old Secretariat, Rajpur Road, Maidens Hotel, Sham Nath Marg",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["Serving upscale Civil Lines estates", "Priority riders", "Cash on Delivery"],
+    highlights: ["Serving upscale Civil Lines estates", "Priority riders", "Doorstep UPI"],
   },
   {
     slug: "kashmere-gate",
@@ -411,7 +411,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110002",
     landmarks: "Feroz Shah Kotla Ground, Maulana Azad Medical College",
     dispatchHub: "Connaught Place Central Station",
-    highlights: ["Hospital & university vicinity delivery", "Discreet packaging", "COD available"],
+    highlights: ["Hospital & university vicinity delivery", "Discreet packaging", "Doorstep UPI available"],
   },
 
   // ================= WEST DELHI (20 Localities) =================
@@ -423,7 +423,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110075",
     landmarks: "Central Market, Sector 6 DDA Market, Manish Global Mall",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Apartment delivery across Sector 6", "100% original vapes", "Cash on Delivery"],
+    highlights: ["Apartment delivery across Sector 6", "100% original vapes", "Doorstep UPI"],
   },
   {
     slug: "dwarka-sector-10",
@@ -443,7 +443,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110078",
     landmarks: "Sector 12 Metro, City Centre Mall, KM Chowk",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Express delivery to society gates", "Discreet unbranded packaging", "COD available"],
+    highlights: ["Express delivery to society gates", "Discreet unbranded packaging", "Doorstep UPI available"],
   },
   {
     slug: "dwarka-sector-21",
@@ -453,7 +453,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110077",
     landmarks: "Sector 21 Metro Interchange, Pacific D21 Mall, Yashobhoomi",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Serving convention center & residential towers", "Genuine stock", "Cash on Delivery"],
+    highlights: ["Serving convention center & residential towers", "Genuine stock", "Doorstep UPI"],
   },
   {
     slug: "rajouri-garden",
@@ -463,7 +463,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110027",
     landmarks: "Main Market, BK Dutt Market, TDI Mall, City Square Mall",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Direct dispatch from Rajouri Hub", "20-minute courier", "COD & UPI accepted"],
+    highlights: ["Direct dispatch from Rajouri Hub", "20-minute courier", "UPI & Express Delivery accepted"],
   },
   {
     slug: "punjabi-bagh",
@@ -473,7 +473,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110026",
     landmarks: "Club Road, Punjabi Bagh Club, East & West Punjabi Bagh",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Club Road cafe & residential delivery", "Factory sealed vapes", "Cash on delivery"],
+    highlights: ["Club Road cafe & residential delivery", "Factory sealed vapes", "Doorstep UPI"],
   },
   {
     slug: "janakpuri",
@@ -493,7 +493,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110063",
     landmarks: "Jwalaheri Market, Radisson Blu, BGH Hospital, Outer Ring Road",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Doorstep courier across all Paschim Vihar blocks", "Discreet boxes", "COD supported"],
+    highlights: ["Doorstep courier across all Paschim Vihar blocks", "Discreet boxes", "Doorstep UPI supported"],
   },
   {
     slug: "vikaspuri",
@@ -503,7 +503,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110018",
     landmarks: "PVR Vikaspuri, Shankar Garden, Outer Ring Road",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Residential society express delivery", "100% genuine guaranteed", "Cash on delivery"],
+    highlights: ["Residential society express delivery", "100% genuine guaranteed", "Doorstep UPI"],
   },
   {
     slug: "tilak-nagar",
@@ -523,7 +523,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110027",
     landmarks: "Pacific Mall Subhash Nagar, Metro Station, Block 1 to 12",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Mall & residential doorstep delivery", "Discreet parcels", "COD available"],
+    highlights: ["Mall & residential doorstep delivery", "Discreet parcels", "Doorstep UPI available"],
   },
   {
     slug: "uttam-nagar",
@@ -543,7 +543,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110027",
     landmarks: "Tagore Garden Metro, Holy Child School, Block A to D",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Fast 20-min delivery", "Tamper-proof packaging", "Cash on Delivery"],
+    highlights: ["Fast 20-min delivery", "Tamper-proof packaging", "Doorstep UPI"],
   },
   {
     slug: "kirti-nagar",
@@ -563,7 +563,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110015",
     landmarks: "Ramesh Nagar Metro, Double Storey, Ring Road",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Express courier service", "Scratch code verification", "Cash on Delivery"],
+    highlights: ["Express courier service", "Scratch code verification", "Doorstep UPI"],
   },
   {
     slug: "bali-nagar",
@@ -583,7 +583,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110015",
     landmarks: "DLF Capital Greens, Moti Nagar Metro, Shivaji Marg",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Priority delivery to DLF Capital Greens towers", "Discreet packing", "COD accepted"],
+    highlights: ["Priority delivery to DLF Capital Greens towers", "Discreet packing", "Doorstep UPI accepted"],
   },
   {
     slug: "patel-nagar-west",
@@ -593,7 +593,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110008",
     landmarks: "West Patel Nagar Market, Shadi Kham Pur, Main Road",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Serving student flats & families", "Factory sealed vapes", "Cash on delivery"],
+    highlights: ["Serving student flats & families", "Factory sealed vapes", "Doorstep UPI"],
   },
   {
     slug: "hari-nagar",
@@ -613,7 +613,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110028",
     landmarks: "Naraina Industrial Area Phase 1 & 2, Naraina Vihar Metro",
     dispatchHub: "Dwarka & Rajouri Garden Station",
-    highlights: ["Industrial area & residential Vihar coverage", "Discreet shipping", "COD available"],
+    highlights: ["Industrial area & residential Vihar coverage", "Discreet shipping", "Doorstep UPI available"],
   },
 
   // ================= NORTH DELHI (15 Localities) =================
@@ -625,7 +625,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110085",
     landmarks: "Jaipur Golden Hospital, Sector 3 Market, Naharpur",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Fast courier across Rohini Sector 3", "100% genuine factory QR code", "COD & UPI"],
+    highlights: ["Fast courier across Rohini Sector 3", "100% genuine factory QR code", "UPI & Express Delivery"],
   },
   {
     slug: "rohini-sector-7",
@@ -635,7 +635,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110085",
     landmarks: "M2K Cinema Rohini, Sector 7 Market, Sai Baba Chowk",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Express delivery near M2K", "Tamper-proof packaging", "Cash on delivery"],
+    highlights: ["Express delivery near M2K", "Tamper-proof packaging", "Doorstep UPI"],
   },
   {
     slug: "rohini-sector-9",
@@ -655,7 +655,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110085",
     landmarks: "Ring Road Mall, Bhagwan Mahavir Hospital, DDA Flats",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Apartment delivery across Sector 13", "Authentic stock", "Cash on delivery"],
+    highlights: ["Apartment delivery across Sector 13", "Authentic stock", "Doorstep UPI"],
   },
   {
     slug: "rohini-sector-18",
@@ -665,7 +665,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110089",
     landmarks: "Rohini Sector 18 Metro, Badli Industrial Link, DDA Pockets",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Serving outer Rohini sectors", "Discreet unbranded packaging", "COD available"],
+    highlights: ["Serving outer Rohini sectors", "Discreet unbranded packaging", "Doorstep UPI available"],
   },
   {
     slug: "pitampura",
@@ -675,7 +675,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110034",
     landmarks: "Netaji Subhash Place (NSP), Pitampura TV Tower, Kohat Enclave",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Direct dispatch to NSP corporate towers & residences", "20-minute delivery", "COD & UPI"],
+    highlights: ["Direct dispatch to NSP corporate towers & residences", "20-minute delivery", "UPI & Express Delivery"],
   },
   {
     slug: "model-town",
@@ -695,7 +695,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110088",
     landmarks: "Max Hospital Shalimar Bagh, Club Road, AL, BL, CA Blocks",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Express courier to all Shalimar Bagh blocks", "Discreet boxes", "Cash on delivery"],
+    highlights: ["Express courier to all Shalimar Bagh blocks", "Discreet boxes", "Doorstep UPI"],
   },
   {
     slug: "kamla-nagar",
@@ -705,7 +705,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110007",
     landmarks: "Bungalow Road, Spark Mall, Chhota Golchakkar, DU Campus",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Student hub priority delivery", "100% genuine verified vapes", "Cash on delivery"],
+    highlights: ["Student hub priority delivery", "100% genuine verified vapes", "Doorstep UPI"],
   },
   {
     slug: "du-north-campus",
@@ -725,7 +725,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110052",
     landmarks: "Deep Market, Satyawati College, Ashok Vihar Phase 1, 2, 3",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Serving all 3 phases of Ashok Vihar", "Factory sealed original", "COD accepted"],
+    highlights: ["Serving all 3 phases of Ashok Vihar", "Factory sealed original", "Doorstep UPI accepted"],
   },
   {
     slug: "keshav-puram",
@@ -745,7 +745,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110085",
     landmarks: "Rohini Court, Lancer Convent, Outer Ring Road",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Prompt delivery to Prashant Vihar residences", "Discreet packaging", "COD available"],
+    highlights: ["Prompt delivery to Prashant Vihar residences", "Discreet packaging", "Doorstep UPI available"],
   },
   {
     slug: "gujranwala-town",
@@ -765,7 +765,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110052",
     landmarks: "Wazirpur Industrial Area, Ring Road, Shalimar Bagh link",
     dispatchHub: "Rohini & Pitampura Dispatch Hub",
-    highlights: ["Serving industrial units & commercial offices", "Discreet parcels", "COD supported"],
+    highlights: ["Serving industrial units & commercial offices", "Discreet parcels", "Doorstep UPI supported"],
   },
 
   // ================= EAST DELHI (14 Localities) =================
@@ -777,7 +777,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110091",
     landmarks: "Mayur Vihar 1 Metro, Pocket 1 to 5, Acharya Niketan Market",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Apartment doorstep delivery", "Factory sealed boxes", "Cash on Delivery"],
+    highlights: ["Apartment doorstep delivery", "Factory sealed boxes", "Doorstep UPI"],
   },
   {
     slug: "mayur-vihar-phase-2",
@@ -797,7 +797,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110096",
     landmarks: "Pocket A1 to A3, Ryan International, Noida Border",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Border link fast delivery", "Authentic scratch codes", "COD accepted"],
+    highlights: ["Border link fast delivery", "Authentic scratch codes", "Doorstep UPI accepted"],
   },
   {
     slug: "laxmi-nagar",
@@ -807,7 +807,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110092",
     landmarks: "V3S Mall, Vikas Marg, Laxmi Nagar Metro, Shakarpur Link",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["CA coaching & student hub courier", "Best competitive prices", "Cash on Delivery"],
+    highlights: ["CA coaching & student hub courier", "Best competitive prices", "Doorstep UPI"],
   },
   {
     slug: "preet-vihar",
@@ -827,7 +827,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110092",
     landmarks: "ISBT Anand Vihar, Railway Terminal, Pacific Mall Link",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Transit priority delivery", "100% original vapes", "Cash on delivery"],
+    highlights: ["Transit priority delivery", "100% original vapes", "Doorstep UPI"],
   },
   {
     slug: "patparganj",
@@ -837,7 +837,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110092",
     landmarks: "Patparganj Industrial Area, Max Super Speciality Hospital",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Industrial & society delivery", "Factory holographic seals", "COD available"],
+    highlights: ["Industrial & society delivery", "Factory holographic seals", "Doorstep UPI available"],
   },
   {
     slug: "ip-extension",
@@ -857,7 +857,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110095",
     landmarks: "Surajmal Vihar, Yamuna Sports Complex, Phase 1 & 2",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Sports complex & residential delivery", "Sealed authentic devices", "COD accepted"],
+    highlights: ["Sports complex & residential delivery", "Sealed authentic devices", "Doorstep UPI accepted"],
   },
   {
     slug: "krishna-nagar",
@@ -867,7 +867,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110051",
     landmarks: "Lal Quarter Market, Vijay Chowk, East Azad Nagar link",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Market & residential doorstep courier", "Original stock", "Cash on delivery"],
+    highlights: ["Market & residential doorstep courier", "Original stock", "Doorstep UPI"],
   },
   {
     slug: "shahdara",
@@ -887,7 +887,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110031",
     landmarks: "Main Market, Subhash Mohalla, Pushta Road",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Textile market courier", "Discreet plain boxes", "Cash on Delivery"],
+    highlights: ["Textile market courier", "Discreet plain boxes", "Doorstep UPI"],
   },
   {
     slug: "geeta-colony",
@@ -897,7 +897,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110031",
     landmarks: "Block 1 to 17, Taj Enclave, Shanti Van link",
     dispatchHub: "Mayur Vihar East Dispatch Hub",
-    highlights: ["Fast doorstep delivery across all blocks", "Genuine products", "COD supported"],
+    highlights: ["Fast doorstep delivery across all blocks", "Genuine products", "Doorstep UPI supported"],
   },
   {
     slug: "surajmal-vihar",
@@ -929,7 +929,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110037",
     landmarks: "Delhi-Gurgaon Expressway, Hotel Strip, Vasant Kunj Bypass",
     dispatchHub: "Aerocity Priority Express Desk",
-    highlights: ["Airport hotel priority delivery", "Authentic scratch verification", "Cash on delivery"],
+    highlights: ["Airport hotel priority delivery", "Authentic scratch verification", "Doorstep UPI"],
   },
   {
     slug: "kapashera",
@@ -949,7 +949,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110061",
     landmarks: "Bijwasan Railway Station, Farmhouse Belts, Dwarka Link Road",
     dispatchHub: "Aerocity Priority Express Desk",
-    highlights: ["Farmhouse & residential delivery", "Discreet packing", "COD accepted"],
+    highlights: ["Farmhouse & residential delivery", "Discreet packing", "Doorstep UPI accepted"],
   },
   {
     slug: "delhi-cantt",
@@ -969,7 +969,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "110021",
     landmarks: "Dhaula Kuan Metro Interchange, South Campus Link, Ridge Road",
     dispatchHub: "Aerocity Priority Express Desk",
-    highlights: ["Junction corridor fast courier", "100% authentic stock", "Cash on delivery"],
+    highlights: ["Junction corridor fast courier", "100% authentic stock", "Doorstep UPI"],
   },
 
   // ================= NOIDA & GREATER NOIDA (10 Localities) =================
@@ -981,7 +981,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201301",
     landmarks: "DLF Mall of India, Atta Market, Wave Silver Tower, Metro Station",
     dispatchHub: "Mayur Vihar & Noida Link Station",
-    highlights: ["Fast delivery to Mall of India & Sector 18 market", "Cash on Delivery", "Doorstep UPI"],
+    highlights: ["Fast delivery to Mall of India & Sector 18 market", "Doorstep UPI", "Doorstep UPI"],
   },
   {
     slug: "noida-sector-50",
@@ -1001,7 +1001,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201309",
     landmarks: "Electronic City Metro, Stellar IT Park, Fortis Hospital Noida",
     dispatchHub: "Mayur Vihar & Noida Link Station",
-    highlights: ["IT park office & residential tower delivery", "100% genuine guaranteed", "COD available"],
+    highlights: ["IT park office & residential tower delivery", "100% genuine guaranteed", "Doorstep UPI available"],
   },
   {
     slug: "noida-sector-75",
@@ -1021,7 +1021,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201301",
     landmarks: "Amrapali Silicon City, Sethi Max Royal, Metro Station",
     dispatchHub: "Mayur Vihar & Noida Link Station",
-    highlights: ["Direct to high-rise security gates", "Factory sealed vapes", "Cash on delivery"],
+    highlights: ["Direct to high-rise security gates", "Factory sealed vapes", "Doorstep UPI"],
   },
   {
     slug: "noida-sector-104",
@@ -1031,7 +1031,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201304",
     landmarks: "Hazipur Market, Sector 104 Cafe Hub, Expressway Link",
     dispatchHub: "Mayur Vihar & Noida Link Station",
-    highlights: ["Boutique cafe hub delivery", "Fast express riders", "COD supported"],
+    highlights: ["Boutique cafe hub delivery", "Fast express riders", "Doorstep UPI supported"],
   },
   {
     slug: "noida-sector-137",
@@ -1051,7 +1051,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201305",
     landmarks: "Advant Navis Business Park, Sector 142 Metro, Oxygen Business Park",
     dispatchHub: "Mayur Vihar & Noida Link Station",
-    highlights: ["Corporate IT park priority delivery", "Discreet packing", "Cash on delivery"],
+    highlights: ["Corporate IT park priority delivery", "Discreet packing", "Doorstep UPI"],
   },
   {
     slug: "greater-noida-pari-chowk",
@@ -1061,7 +1061,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201310",
     landmarks: "Pari Chowk Roundabout, Ansal Plaza, Alpha 1, Jaypee Greens link",
     dispatchHub: "Mayur Vihar & Noida Link Station",
-    highlights: ["Scheduled same-day express courier", "100% factory original", "COD available"],
+    highlights: ["Scheduled same-day express courier", "100% factory original", "Doorstep UPI available"],
   },
   {
     slug: "gaur-city-greater-noida-west",
@@ -1083,7 +1083,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "122002",
     landmarks: "Cyber Hub, Building 10, Infinity Towers, Rapid Metro",
     dispatchHub: "South Delhi & Gurgaon Expressway Corridor",
-    highlights: ["Express delivery to corporate towers", "Discreet plain packaging", "Doorstep UPI & COD"],
+    highlights: ["Express delivery to corporate towers", "Discreet plain packaging", "Doorstep UPI & Doorstep UPI"],
   },
   {
     slug: "dlf-phase-1",
@@ -1093,7 +1093,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "122002",
     landmarks: "Silver Oaks, Shopping Mall, Arjun Marg, Golf Course Road link",
     dispatchHub: "South Delhi & Gurgaon Expressway Corridor",
-    highlights: ["Bungalow and condo delivery", "100% genuine scratch code", "Cash on delivery"],
+    highlights: ["Bungalow and condo delivery", "100% genuine scratch code", "Doorstep UPI"],
   },
   {
     slug: "dlf-phase-2",
@@ -1123,7 +1123,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "122018",
     landmarks: "Sector 56, Sector 65, M3M Urbana, Ireo Grand Arch",
     dispatchHub: "South Delhi & Gurgaon Expressway Corridor",
-    highlights: ["Serving new residential belts", "Factory QR verification", "COD accepted"],
+    highlights: ["Serving new residential belts", "Factory QR verification", "Doorstep UPI accepted"],
   },
   {
     slug: "sohna-road",
@@ -1133,7 +1133,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "122018",
     landmarks: "Subhash Chowk, Vatika City, Omaxe City Centre, Sector 48-49",
     dispatchHub: "South Delhi & Gurgaon Expressway Corridor",
-    highlights: ["Apartment gate express courier", "Tamper-proof boxes", "Cash on Delivery"],
+    highlights: ["Apartment gate express courier", "Tamper-proof boxes", "Doorstep UPI"],
   },
   {
     slug: "mg-road-gurgaon",
@@ -1153,7 +1153,7 @@ export const LOCALITIES: Locality[] = [
     pincode: "201014",
     landmarks: "Shipra Mall, Habitat Centre, Ahinsa Khand 1 & 2, Vaibhav Khand",
     dispatchHub: "Mayur Vihar & Anand Vihar Link",
-    highlights: ["Serving all Khand societies in Indirapuram", "Discreet packaging", "Cash on Delivery"],
+    highlights: ["Serving all Khand societies in Indirapuram", "Discreet packaging", "Doorstep UPI"],
   },
   {
     slug: "vaishali",

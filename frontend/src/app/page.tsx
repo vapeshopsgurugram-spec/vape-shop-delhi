@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   title: {
     absolute: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
   },
-  description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Cash on Delivery (COD).",
+  description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Doorstep UPI.",
   alternates: {
     canonical: "https://www.vapeshop-delhi.com",
   },
   openGraph: {
     title: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
-    description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Cash on Delivery (COD).",
+    description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Doorstep UPI.",
     url: "https://www.vapeshop-delhi.com",
     siteName: "Vape Shop Delhi",
     locale: "en_IN",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
-    description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Cash on Delivery (COD).",
+    description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Doorstep UPI.",
   },
 };
 import {
@@ -146,8 +146,8 @@ const FAQS = [
     a: "Vape Shop Delhi (www.vapeshop-delhi.com) is Delhi's most trusted online store for 100% genuine disposable vapes, pod systems, replacement coils, and imported nic salts. Every device is backed by official manufacturer holographic scratch-off QR codes, with lightning-fast 30 to 60-minute express courier delivery across South Delhi, Central Delhi, West Delhi, North Delhi, and Delhi NCR.",
   },
   {
-    q: "How can I buy from a vape shop in Delhi with Cash on Delivery (COD)?",
-    a: "Ordering with Cash on Delivery (COD) is seamless. Simply select your favorite vape on our website or text our 24/7 WhatsApp dispatch desk (+91 77422 43176). We ship via dedicated local couriers with zero advance payment required. You inspect the tamper-evident package at your doorstep and pay via cash or UPI (Google Pay, PhonePe, Paytm).",
+    q: "How can I buy from a vape shop in Delhi with Doorstep UPI?",
+    a: "Ordering with Doorstep UPI is seamless. Simply select your favorite vape on our website or text our 24/7 WhatsApp dispatch desk (+91 77422 43176). We ship via dedicated local couriers with zero advance payment required. You inspect the tamper-evident package at your doorstep and pay via cash or UPI (Google Pay, PhonePe, Paytm).",
   },
   {
     q: "How fast is delivery from Vape Shop Delhi to South Delhi, CP, and Dwarka?",
@@ -175,11 +175,11 @@ const FAQS = [
   },
   {
     q: "Can I get late night or 24/7 express vape delivery in Delhi?",
-    a: "Yes, our hyperlocal delivery fleet in Delhi operates late hours for emergency refills. We deliver across South Delhi, Central Delhi, West Delhi, and Aerocity with express two-wheeler couriers and Cash on Delivery (COD). You can message our WhatsApp dispatch desk (+91 77422 43176) anytime to check real-time rider availability.",
+    a: "Yes, our hyperlocal delivery fleet in Delhi operates late hours for emergency refills. We deliver across South Delhi, Central Delhi, West Delhi, and Aerocity with express two-wheeler couriers and Doorstep UPI. You can message our WhatsApp dispatch desk (+91 77422 43176) anytime to check real-time rider availability.",
   },
   {
     q: "Do you deliver vapes to Noida, Greater Noida, and Gurgaon (Gurugram)?",
-    a: "Yes! In addition to full coverage across New Delhi, we provide same-day express doorstep delivery to Noida (Sector 18, Sector 62, Sector 137), Greater Noida, and Gurgaon (DLF Phase 1-5, Cyber City, Golf Course Road). All orders come with factory scratch-off QR codes and Cash on Delivery.",
+    a: "Yes! In addition to full coverage across New Delhi, we provide same-day express doorstep delivery to Noida (Sector 18, Sector 62, Sector 137), Greater Noida, and Gurgaon (DLF Phase 1-5, Cyber City, Golf Course Road). All orders come with factory scratch-off QR codes and Doorstep UPI.",
   },
   {
     q: "What is the difference between disposable vapes and refillable pod kits?",
@@ -263,7 +263,7 @@ export default function HomePage() {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Cash on Delivery (COD) Vape Orders",
+            name: "Doorstep UPI Vape Orders",
           },
         },
       ],
@@ -313,7 +313,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed max-w-2xl">
-                Looking for a verified <strong className="font-semibold text-slate-900">vape shop in Delhi</strong>? Get 100% genuine disposable vapes (Elf Bar, Lost Mary, Yuoto, Geek Bar), refillable pod kits (Caliburn, Vaporesso), coils, and premium imported nicotine salts delivered within 30–60 minutes across all Delhi NCR sectors with Cash on Delivery (COD).
+                Looking for a verified <strong className="font-semibold text-slate-900">vape shop in Delhi</strong>? Get 100% genuine disposable vapes (Elf Bar, Lost Mary, Yuoto, Geek Bar), refillable pod kits (Caliburn, Vaporesso), coils, and premium imported nicotine salts delivered within 30–60 minutes across all Delhi NCR sectors with Doorstep UPI.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -499,7 +499,7 @@ export default function HomePage() {
               </h2>
             </div>
             <p className="text-[11px] sm:text-xs text-orange-100/90 max-w-md hidden md:block">
-              Order smoothly without advance payments. 30–60 min courier with COD &amp; scratch-code verification.
+              Order smoothly without advance payments. 30–60 min courier with Doorstep UPI &amp; scratch-code verification.
             </p>
           </div>
 
@@ -536,7 +536,7 @@ export default function HomePage() {
                 3
               </div>
               <div className="min-w-0">
-                <h3 className="font-bold text-xs sm:text-sm text-white leading-tight">Verify QR &amp; Pay via COD</h3>
+                <h3 className="font-bold text-xs sm:text-sm text-white leading-tight">Verify QR &amp; Pay via Doorstep UPI</h3>
                 <p className="text-[11px] text-orange-100/90 leading-snug mt-0.5">
                   Scan scratch code to verify originality, then pay via Cash or UPI.
                 </p>
@@ -685,10 +685,10 @@ export default function HomePage() {
             <div className="p-4 rounded-2xl bg-white border border-orange-100 shadow-2xs space-y-1.5">
               <h3 className="font-bold text-slate-900 flex items-center gap-1.5 text-xs sm:text-sm">
                 <CreditCard className="w-4 h-4 text-amber-500 shrink-0" />
-                100% Cash on Delivery &amp; Doorstep UPI
+                100% Doorstep UPI &amp; Doorstep UPI
               </h3>
               <p className="text-slate-600 leading-relaxed text-[11px] sm:text-xs">
-                Zero upfront financial risk. Inspect your discreet, unbranded package upon arrival at your doorstep in Delhi, then pay seamlessly via <strong>Cash on Delivery (COD)</strong> or scan the rider&apos;s UPI scanner using <strong>Google Pay, PhonePe, Paytm, or BHIM</strong>.
+                Zero upfront financial risk. Inspect your discreet, unbranded package upon arrival at your doorstep in Delhi, then pay seamlessly via <strong>Doorstep UPI</strong> or scan the rider&apos;s UPI scanner using <strong>Google Pay, PhonePe, Paytm, or BHIM</strong>.
               </p>
             </div>
           </div>
@@ -777,7 +777,7 @@ export default function HomePage() {
                 { label: "Connaught Place Vape Store", href: "/contact" },
                 { label: "Dwarka Vape Delivery", href: "/products" },
                 { label: "Saket & GK Vapes", href: "/products" },
-                { label: "Cash on Delivery Vapes Delhi", href: "/products" },
+                { label: "Express Vape Delivery Delhi", href: "/products" },
                 { label: "Late Night Vape Delivery Delhi", href: "/contact" },
               ].map((chip) => (
                 <Link
@@ -849,6 +849,70 @@ export default function HomePage() {
         {/* 10. Verified Customer Reviews (Loved across Delhi NCR) */}
         <section className="w-full">
           <CustomerReviews />
+        </section>
+
+        {/* 10.5 About Us Section (2-Column Template Layout) */}
+        <section className="rounded-3xl bg-white border border-orange-100 p-6 sm:p-10 shadow-xs">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-3.5">
+              <span className="text-[11px] font-extrabold uppercase tracking-wider text-orange-600 block">
+                ABOUT US
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight leading-snug">
+                Vape Shop Delhi – Premium Vapes,{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 via-amber-500 to-orange-500">
+                  Pods &amp; E-Liquids
+                </span>
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Welcome to <strong>Vape Shop Delhi</strong>, a premier destination for customers looking for a curated range of vape products, disposable vapes, pod systems, and e-liquids in Delhi. We focus on providing genuine products, clear product information, verified scannable authentication, and responsive customer support.
+              </p>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Our collection includes products from popular international brands such as <strong>Elf Bar, Lost Mary, Uwell Caliburn, Vaporesso, Geek Bar, Yuoto, and IGET</strong>. Whether you&apos;re searching for disposable vapes in Delhi, refillable vape pods, premium nicotine salts, or replacement coils, our range is designed to make product discovery simple and convenient.
+              </p>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                We serve customers across Delhi NCR—including <strong>South Delhi (Saket, Hauz Khas, GK), Central Delhi (Connaught Place), West Delhi (Dwarka, Rajouri Garden), North Delhi (Rohini, Pitampura), East Delhi, and Noida/Gurgaon</strong>—with fast same-day local delivery support (within 30–60 mins) and responsive assistance.
+              </p>
+            </div>
+
+            <div className="lg:col-span-5 space-y-3">
+              <div className="p-4 rounded-2xl bg-orange-50/40 border border-orange-100 flex items-start gap-3.5">
+                <div className="w-9 h-9 rounded-xl bg-white border border-orange-200/80 text-orange-600 flex items-center justify-center shrink-0">
+                  <ShieldCheck className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">100% Authentic</h3>
+                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                    Original products sourced from authorized channels with verifiable scratch QR codes.
+                  </p>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-orange-50/40 border border-orange-100 flex items-start gap-3.5">
+                <div className="w-9 h-9 rounded-xl bg-white border border-orange-200/80 text-orange-600 flex items-center justify-center shrink-0">
+                  <Zap className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">Same-Day Support</h3>
+                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                    Quick replies on WhatsApp &amp; 30–60 mins express courier dispatch across all Delhi pin codes.
+                  </p>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-white border-2 border-orange-400/80 shadow-xs flex items-start gap-3.5">
+                <div className="w-9 h-9 rounded-xl bg-orange-500 text-white flex items-center justify-center shrink-0">
+                  <CheckCircle2 className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">Curated Range</h3>
+                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                    Best-selling devices &amp; rich imported flavors, always in stock and ready to ship in Delhi.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </section>
 
         {/* 11. Why We Are Delhi's #1 Choice (3-Card Trust Grid) */}

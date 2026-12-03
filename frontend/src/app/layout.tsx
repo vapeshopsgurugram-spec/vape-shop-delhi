@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     default: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
     template: "%s | Vape Shop Delhi",
   },
-  description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Cash on Delivery (COD).",
+  description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Doorstep UPI.",
     keywords: [
     "Vape Shop Delhi",
     "Vape Shop in Delhi",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
-    description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Cash on Delivery (COD).",
+    description: "Vape Shop Delhi – Buy 100% authentic disposable vapes, pod kits & nic salts. 30–60 min express doorstep delivery across Delhi NCR with Doorstep UPI.",
     url: "https://www.vapeshop-delhi.com",
     siteName: "Vape Shop Delhi",
     locale: "en_IN",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Vape Shop Delhi | 60-90 Mins Express Delivery | Buy Genuine Vapes",
     description:
-      "Buy 100% genuine disposable vapes, pod kits & nic salts in Delhi. 60–90 mins express doorstep delivery across Delhi NCR. Cash on Delivery (COD) available.",
+      "Buy 100% genuine disposable vapes, pod kits & nic salts in Delhi. 60–90 mins express doorstep delivery across Delhi NCR. Doorstep UPI & Express Delivery available.",
     images: ["/banners/delhi-vape-banner-1.png"],
   },
   robots: {
@@ -127,10 +127,10 @@ export default function RootLayout({
     logo: "https://www.vapeshop-delhi.com/vape-shop-delhi-logo.png",
     image: "https://www.vapeshop-delhi.com/banners/delhi-vape-banner-1.png",
     description:
-      "Delhi's #1 premier vape shop for 100% authentic disposable vapes, refillable pod kits, coils & imported nic salts. 30-60 min express delivery across South Delhi, Central Delhi, West Delhi, North Delhi, East Delhi, and Aerocity with COD & UPI.",
+      "Delhi's #1 premier vape shop for 100% authentic disposable vapes, refillable pod kits, coils & imported nic salts. 30-60 min express delivery across South Delhi, Central Delhi, West Delhi, North Delhi, East Delhi, and Aerocity with UPI & Express Delivery.",
     telephone: "+91 77422 43176",
     priceRange: "₹₹",
-    paymentAccepted: ["Cash on Delivery", "UPI", "Google Pay", "PhonePe", "Paytm"],
+    paymentAccepted: ["Doorstep UPI", "UPI", "Google Pay", "PhonePe", "Paytm"],
     currenciesAccepted: "INR",
     hasMap: "https://maps.google.com/?q=Connaught+Place+New+Delhi",
     address: {
@@ -192,7 +192,7 @@ export default function RootLayout({
     name: "Vape Shop Delhi",
     alternateName: ["Vape Shop Delhi Store", "VapeShop Delhi", "VapeShopDelhi"],
     description:
-      "Premier Vape Shop in Delhi & Delhi NCR - 30-60 min express delivery with Cash on Delivery & UPI.",
+      "Premier Vape Shop in Delhi & Delhi NCR - 30-60 min express delivery with Doorstep UPI & UPI.",
     publisher: {
       "@id": "https://www.vapeshop-delhi.com/#store",
     },

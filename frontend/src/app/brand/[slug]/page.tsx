@@ -37,7 +37,7 @@ export async function generateMetadata({
   }
 
   const title = `Buy ${brand.name} in Delhi | 100% Authentic (30m Delivery)`;
-  const description = `Buy 100% original ${brand.name} vapes and devices in Delhi from Vape Shop Delhi. Express 30–60 min doorstep delivery across Delhi NCR with Cash on Delivery (COD) & UPI.`;
+  const description = `Buy 100% original ${brand.name} vapes and devices in Delhi from Vape Shop Delhi. Express 30–60 min doorstep delivery across Delhi NCR with Doorstep UPI & Express Delivery.`;
   const canonicalUrl = `${SITE_CONFIG.siteUrl}/brand/${brand.slug}`;
 
   return {
@@ -49,7 +49,7 @@ export async function generateMetadata({
       `${brand.name} Price Delhi`,
       `${brand.name} Vape Shop Delhi`,
       `Original ${brand.name} India`,
-      `${brand.name} Cash on Delivery Delhi`,
+      `${brand.name} Doorstep UPI Delhi`,
     ],
     alternates: {
       canonical: canonicalUrl,
