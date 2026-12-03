@@ -140,7 +140,7 @@ export default function Navbar() {
               >
                 <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 shadow-sm border border-orange-200/80 group-hover:scale-105 transition-transform">
                   <Image
-                    src="/vape-shop-delhi-logo.png"
+                    src="/Vape Shop Delhi Logo.png"
                     alt="Vape Shop Delhi Logo"
                     fill
                     priority

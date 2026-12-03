@@ -57,7 +57,7 @@ export default function Footer() {
             <Link href="/" className="inline-flex items-center gap-3 group">
               <div className="relative w-10 h-10 rounded-xl overflow-hidden shrink-0 shadow-md border border-orange-500/40">
                 <Image
-                  src="/vape-shop-delhi-logo.png"
+                  src="/Vape Shop Delhi Logo.png"
                   alt="Vape Shop Delhi Logo"
                   fill
                   sizes="40px"
