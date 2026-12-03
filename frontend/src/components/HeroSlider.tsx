@@ -97,7 +97,7 @@ export default function HeroSlider() {
 
   return (
     <div
-      className="relative w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-[76px] sm:pt-[88px] lg:pt-[98px]"
+      className="relative w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-[96px] sm:pt-[108px] lg:pt-[116px]"
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >

@@ -50,6 +50,8 @@ import ProductCard from "@/components/ProductCard";
 import HeroSlider from "@/components/HeroSlider";
 import DelhiLiveCommandHub from "@/components/DelhiLiveCommandHub";
 import CustomerReviews from "@/components/CustomerReviews";
+import HomeCatalogSection from "@/components/HomeCatalogSection";
+import HomeFaqAccordion from "@/components/HomeFaqAccordion";
 
 const DELIVERY_HUBS = [
   {
@@ -290,146 +292,140 @@ export default function HomePage() {
       </section>
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 sm:space-y-10 py-3 sm:py-6">
-        {/* Delhi NCR Authority Hero Heading Block (Page 1 Google Rank Booster) */}
-        <section className="text-center space-y-3.5 sm:space-y-4 pt-1 sm:pt-3 pb-2 sm:pb-3 max-w-4xl mx-auto">
-          {/* Top Pill Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-orange-50/90 border border-orange-200/90 text-orange-700 text-xs sm:text-[13px] font-semibold shadow-2xs">
-            <span className="w-2 h-2 rounded-full bg-orange-500 animate-pulse" />
-            <span>⚡ 30-60 Min Express Delivery</span>
-            <span className="text-orange-300">|</span>
-            <span className="text-slate-700 font-medium">South • West • Central • North Delhi</span>
-          </div>
-
-          {/* Main Authority Heading */}
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
-            Vape Shop Delhi <br className="hidden sm:inline" />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 via-amber-500 to-orange-500">
-              #1 Online Vape &amp; Pod Store
-            </span>
-          </h1>
-
-          {/* Keyword Rich SEO Description */}
-          <p className="max-w-3xl mx-auto text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed font-normal px-2">
-            Looking for a trusted <strong className="font-semibold text-slate-900">Vape Shop in Delhi</strong>? Buy 100% authentic disposable vapes, refillable pod kits, and imported nic salts from <strong className="font-semibold text-slate-900">Vape Shop Delhi</strong> with 30–60 min doorstep courier across South, West, Central &amp; North Delhi and Cash on Delivery (COD).
-          </p>
-
-          {/* Trending Category Quick Links */}
-          <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 pt-1 text-xs">
-            <span className="text-[11px] sm:text-xs font-bold text-slate-400 tracking-wider uppercase mr-1">
-              TRENDING IN DELHI:
-            </span>
-            <Link
-              href="/category/disposable-vapes"
-              className="px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 text-slate-700 font-semibold shadow-2xs hover:text-orange-600 hover:border-orange-400 hover:shadow-xs transition-all"
-            >
-              Disposable Vapes
-            </Link>
-            <Link
-              href="/category/pod-systems"
-              className="px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 text-slate-700 font-semibold shadow-2xs hover:text-orange-600 hover:border-orange-400 hover:shadow-xs transition-all"
-            >
-              Pod Systems &amp; Kits
-            </Link>
-            <Link
-              href="/category/e-liquids"
-              className="px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 text-slate-700 font-semibold shadow-2xs hover:text-orange-600 hover:border-orange-400 hover:shadow-xs transition-all"
-            >
-              Nic Salts &amp; E-Liquids
-            </Link>
-            <Link
-              href="/category/coils-pods"
-              className="px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 text-slate-700 font-semibold shadow-2xs hover:text-orange-600 hover:border-orange-400 hover:shadow-xs transition-all"
-            >
-              Replacement Coils &amp; Pods
-            </Link>
-          </div>
-        </section>
-
-        {/* 1. Ultra-Compact Visual Category Row (Streamlined for Desktop & Phone) */}
-        <section className="space-y-2.5 sm:space-y-3">
-          <div className="flex items-center justify-between border-b border-orange-100/80 pb-2">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-orange-500 animate-pulse" />
-              <h2 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight">
-                Explore Categories
-              </h2>
-              <span className="hidden sm:inline-block text-[11px] font-semibold text-orange-600 bg-orange-50 px-2 py-0.5 rounded-full border border-orange-200/60">
-                Same-Day Delhi Dispatch
-              </span>
-            </div>
-            <Link
-              href="/products"
-              className="text-xs font-bold text-orange-600 hover:text-orange-700 flex items-center gap-1 group"
-            >
-              <span>View All</span>
-              <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-            </Link>
-          </div>
-
-          {/* Desktop & Mobile: Ultra-Compact 1-Row Capsules (Saves ~150px vertical height) */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3">
-            {CATEGORIES.map((cat) => {
-              const iconMap: Record<string, string> = {
-                disposable: "🔥",
-                pods: "⚡",
-                "nic-salts": "💧",
-                accessories: "🔧",
-              };
-              return (
-                <Link
-                  key={cat.id}
-                  href={`/category/${cat.slug}`}
-                  className="group flex items-center justify-between p-2 sm:p-2.5 px-2.5 sm:px-3 rounded-xl sm:rounded-2xl bg-white border border-orange-200/80 hover:border-orange-400 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
-                >
-                  <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
-                    <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-orange-50 group-hover:bg-orange-500 text-sm sm:text-base flex items-center justify-center shrink-0 transition-colors shadow-2xs">
-                      {iconMap[cat.id] || "📦"}
-                    </span>
-                    <div className="min-w-0">
-                      <h3 className="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-orange-600 truncate transition-colors leading-tight">
-                        {cat.name}
-                      </h3>
-                      <p className="text-[10px] sm:text-[11px] text-slate-400 font-medium truncate mt-0.5">
-                        {cat.count} Items · 30-Min Courier
-                      </p>
-                    </div>
-                  </div>
-                  <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-300 group-hover:text-orange-600 group-hover:translate-x-0.5 shrink-0 transition-all ml-1" />
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-
-        {/* 2. Featured Bestsellers in Delhi Grid (Products immediately in view on Desktop & Phone) */}
-        <section className="space-y-4 sm:space-y-5">
-          <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-1.5 sm:gap-2 border-b border-orange-100 pb-2.5 sm:pb-3">
-            <div>
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-600 uppercase tracking-wider mb-0.5">
-                <Flame className="h-4 w-4" /> Bestsellers in Delhi
+        {/* 1. Template-Matched Hero Authority + Stats + Delhi Neighborhoods Strip */}
+        <section className="rounded-3xl bg-white border border-orange-100/90 p-5 sm:p-8 lg:p-10 shadow-xs space-y-6 sm:space-y-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+            {/* Left: Authority Heading & CTAs */}
+            <div className="lg:col-span-7 space-y-4 text-left">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-orange-50 border border-orange-200/80 text-orange-700 text-[11px] sm:text-xs font-bold">
+                <span className="w-2 h-2 rounded-full bg-orange-500 animate-pulse" />
+                <span>100% Genuine Vape Shop</span>
+                <span className="text-orange-300">•</span>
+                <span className="text-slate-700">Delhi Express Hub</span>
               </div>
-              <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-slate-900 tracking-tight">
-                Vape Shop Delhi – Best Vape Shop in Delhi
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-600 mt-1 font-medium">
-                Order 100% authentic disposable vapes &amp; pod kits with fast 30–60 min doorstep courier and Cash on Delivery (COD) across Delhi NCR.
+
+              <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-[1.15]">
+                Vape Shop Delhi —{" "}
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 via-amber-500 to-orange-500">
+                  #1 Authentic Store
+                </span>{" "}
+                &amp; 30-Min Fast Delivery
+              </h1>
+
+              <p className="text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed max-w-2xl">
+                Looking for a verified <strong className="font-semibold text-slate-900">vape shop in Delhi</strong>? Get 100% genuine disposable vapes (Elf Bar, Lost Mary, Yuoto, Geek Bar), refillable pod kits (Caliburn, Vaporesso), coils, and premium imported nicotine salts delivered within 30–60 minutes across all Delhi NCR sectors with Cash on Delivery (COD).
               </p>
+
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <a
+                  href="#bestsellers"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white text-xs sm:text-sm font-bold shadow-md shadow-orange-500/20 transition-all active:scale-95"
+                >
+                  <Sparkles className="w-4 h-4" />
+                  <span>Explore Bestsellers</span>
+                  <ArrowRight className="w-4 h-4" />
+                </a>
+                <a
+                  href="#delivery-zones"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-orange-50/70 border border-slate-200 hover:border-orange-300 text-slate-800 text-xs sm:text-sm font-bold shadow-2xs transition-all"
+                >
+                  <Truck className="w-4 h-4 text-orange-600" />
+                  <span>Delivery Zones</span>
+                </a>
+              </div>
             </div>
-            <Link
-              href="/products"
-              className="text-xs font-bold text-orange-600 hover:text-orange-700 flex items-center gap-1"
-            >
-              <span>Explore Entire Catalog</span>
-              <ChevronRight className="w-3.5 h-3.5" />
-            </Link>
+
+            {/* Right: 3 Clean Stat Cards */}
+            <div className="lg:col-span-5 grid grid-cols-3 gap-2.5 sm:gap-3.5">
+              <div className="p-3.5 sm:p-5 rounded-2xl bg-orange-50/50 border border-orange-100 text-center space-y-1">
+                <div className="text-xl sm:text-2xl lg:text-3xl font-black text-orange-600 tracking-tight">
+                  100%
+                </div>
+                <div className="text-[11px] sm:text-xs font-semibold text-slate-600">
+                  Authentic
+                </div>
+              </div>
+              <div className="p-3.5 sm:p-5 rounded-2xl bg-orange-50/50 border border-orange-100 text-center space-y-1">
+                <div className="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 tracking-tight">
+                  30-60m
+                </div>
+                <div className="text-[11px] sm:text-xs font-semibold text-slate-600">
+                  Delhi Delivery
+                </div>
+              </div>
+              <div className="p-3.5 sm:p-5 rounded-2xl bg-orange-50/50 border border-orange-100 text-center space-y-1">
+                <div className="text-xl sm:text-2xl lg:text-3xl font-black text-orange-600 tracking-tight">
+                  10K+
+                </div>
+                <div className="text-[11px] sm:text-xs font-semibold text-slate-600">
+                  Happy Vapers
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-6">
-            {PRODUCTS.map((prod) => (
-              <ProductCard key={prod.id} product={prod} />
-            ))}
+          {/* Neighborhoods Quick-Coverage Strip */}
+          <div className="pt-5 border-t border-orange-100/90 space-y-3.5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <div>
+                <span className="text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-orange-600 flex items-center gap-1">
+                  <Clock className="w-3.5 h-3.5" /> EXPRESS 30–60 MINUTES COVERAGE
+                </span>
+                <h2 className="text-sm sm:text-base font-bold text-slate-900 mt-0.5">
+                  Same-Day Delivery Across Delhi Neighborhoods
+                </h2>
+              </div>
+              <div className="flex items-center gap-2">
+                <Link
+                  href="/contact"
+                  className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:border-orange-300 text-xs font-bold text-slate-700 hover:text-orange-600 transition-colors"
+                >
+                  All Sectors &gt;
+                </Link>
+                <a
+                  href={`https://wa.me/${STORE_INFO.whatsappNumber}?text=${encodeURIComponent("Hi Vape Shop Delhi! Please check delivery ETA for my area.")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white text-xs font-bold shadow-xs transition-all"
+                >
+                  Check My Sector
+                </a>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5 sm:gap-2">
+              {[
+                { name: "Saket", eta: "20m", slug: "saket" },
+                { name: "Connaught Place", eta: "15m", slug: "connaught-place" },
+                { name: "Hauz Khas", eta: "25m", slug: "hauz-khas" },
+                { name: "Greater Kailash", eta: "25m", slug: "greater-kailash-1" },
+                { name: "Vasant Kunj", eta: "25m", slug: "vasant-kunj" },
+                { name: "Dwarka", eta: "30m", slug: "dwarka-sector-12" },
+                { name: "Rajouri Garden", eta: "25m", slug: "rajouri-garden" },
+                { name: "Punjabi Bagh", eta: "25m", slug: "punjabi-bagh" },
+                { name: "Rohini", eta: "30m", slug: "rohini-sector-7" },
+                { name: "Pitampura", eta: "25m", slug: "pitampura" },
+                { name: "Mayur Vihar", eta: "30m", slug: "mayur-vihar-phase-1" },
+                { name: "Aerocity", eta: "20m", slug: "aerocity" },
+                { name: "Noida Sec 18", eta: "35m", slug: "noida-sector-18" },
+                { name: "Cyber City GGN", eta: "30m", slug: "dlf-cyber-city" },
+              ].map((hub) => (
+                <Link
+                  key={hub.slug}
+                  href={`/vape-shop/${hub.slug}`}
+                  className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-white hover:bg-orange-50 border border-slate-200/90 hover:border-orange-300 text-[11px] sm:text-xs font-semibold text-slate-700 hover:text-orange-700 shadow-2xs transition-all"
+                >
+                  <MapPin className="w-3 h-3 text-orange-500 shrink-0" />
+                  <span>{hub.name}</span>
+                  <span className="text-[10px] text-slate-400 font-medium">({hub.eta})</span>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
+
+        {/* 2. Interactive Catalog with Category Tabs + Live Search */}
+        <HomeCatalogSection />
 
         {/* 3. Asymmetric Delhi Live Command Center & Bento Showcase (Desktop Hub below Bestsellers) */}
         <section className="hidden md:block w-full">
@@ -550,7 +546,7 @@ export default function HomePage() {
         </section>
 
         {/* 6. Delhi Delivery Hubs (100% Comprehensive Delhi Matrix) */}
-        <section className="p-6 sm:p-10 rounded-3xl bg-white border border-orange-100 shadow-sm space-y-8">
+        <section id="delivery-zones" className="p-6 sm:p-10 rounded-3xl bg-white border border-orange-100 shadow-sm space-y-8 scroll-mt-28">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold text-orange-600 uppercase tracking-wider">
               Hyperlocal Delhi Coverage
@@ -855,41 +851,55 @@ export default function HomePage() {
           <CustomerReviews />
         </section>
 
-        {/* 11. Frequently Asked Questions (Delhi Specific with FAQPage Schema) */}
-        <section className="max-w-5xl mx-auto space-y-6">
+        {/* 11. Why We Are Delhi's #1 Choice (3-Card Trust Grid) */}
+        <section className="space-y-6 pt-2">
           <div className="text-center space-y-2">
-            <span className="text-xs font-bold text-orange-600 uppercase tracking-wider flex items-center justify-center gap-1">
-              <HelpCircle className="h-3.5 w-3.5" /> Delhi FAQs
+            <span className="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider text-orange-600 block">
+              UNMATCHED QUALITY
             </span>
-            <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-              Frequently Asked Questions in Delhi
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-tight">
+              Why We Are Delhi&apos;s #1 Choice
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto">
-              Essential guidance on electronic cigarette legal provisions, Delhi regulations, and doorstep delivery details.
+              Every single piece is backed by our zero-counterfeit guarantee and genuine QR verification.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
-            {FAQS.map((faq, index) => (
-              <div
-                key={faq.q}
-                className="p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-white border border-slate-200/90 shadow-2xs hover:border-orange-300 hover:shadow-xs transition-all flex flex-col justify-start"
-              >
-                <div className="flex items-start gap-2.5">
-                  <span className="shrink-0 w-5 h-5 rounded-md bg-orange-50 border border-orange-200 text-orange-700 text-[10px] font-extrabold flex items-center justify-center mt-0.5">
-                    {index + 1}
-                  </span>
-                  <h3 className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
-                    {faq.q}
-                  </h3>
-                </div>
-                <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-2 pl-7.5">
-                  {faq.a}
-                </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-white border border-orange-100 shadow-2xs hover:shadow-md hover:border-orange-300 transition-all space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200/70 text-orange-600 flex items-center justify-center">
+                <ShieldCheck className="w-5 h-5" />
               </div>
-            ))}
+              <h3 className="text-base font-bold text-slate-900">100% Genuine Guaranteed</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Scan the security hologram scratch sticker on every product package directly on brand official websites before paying.
+              </p>
+            </div>
+
+            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-white border border-orange-100 shadow-2xs hover:shadow-md hover:border-orange-300 transition-all space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200/70 text-orange-600 flex items-center justify-center">
+                <Clock className="w-5 h-5" />
+              </div>
+              <h3 className="text-base font-bold text-slate-900">30–60 Mins Express Delivery</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Got a craving? Our hyperlocal courier network delivers straight to your doorstep across Delhi NCR in 30 to 60 minutes.
+              </p>
+            </div>
+
+            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-white border border-orange-100 shadow-2xs hover:shadow-md hover:border-orange-300 transition-all space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200/70 text-orange-600 flex items-center justify-center">
+                <PackageCheck className="w-5 h-5" />
+              </div>
+              <h3 className="text-base font-bold text-slate-900">100% Discreet Packaging</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Orders are packed in completely plain, secure, unbranded packaging with tamper seals to protect your complete privacy.
+              </p>
+            </div>
           </div>
         </section>
+
+        {/* 12. Interactive FAQ Accordion (Delhi Specific with FAQPage Schema) */}
+        <HomeFaqAccordion faqs={FAQS} />
       </main>
     </>
   );
