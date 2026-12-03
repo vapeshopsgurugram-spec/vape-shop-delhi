@@ -54,25 +54,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-slate-800/80">
           {/* Column 1: Brand + Description + 4 Trust Badges + Contact */}
           <div className="lg:col-span-4 space-y-4">
-            <Link href="/" className="inline-flex items-center gap-3 group">
-              <div className="relative w-10 h-10 rounded-xl overflow-hidden shrink-0 shadow-md border border-orange-500/40">
-                <Image
-                  src="/Vape Shop Delhi Logo.png"
-                  alt="Vape Shop Delhi Logo"
-                  fill
-                  sizes="40px"
-                  className="object-cover"
-                />
-              </div>
-              <div className="flex flex-col">
-                <div className="flex items-center text-xl font-black tracking-tight leading-none">
-                  <span className="text-white">VAPE SHOP</span>
-                  <span className="text-orange-400 font-extrabold ml-1.5">DELHI</span>
-                </div>
-                <span className="text-[9px] font-bold text-slate-400 tracking-[0.22em] uppercase mt-1">
-                  VAPESHOP-DELHI.COM
-                </span>
-              </div>
+            <Link href="/" className="inline-flex items-center group">
+              <Image
+                src="/Vape Shop Delhi Logo.png"
+                alt="Vape Shop Delhi"
+                width={180}
+                height={50}
+                className="h-11 sm:h-12 w-auto object-contain"
+              />
             </Link>
 
             <p className="text-slate-400 text-xs leading-relaxed">

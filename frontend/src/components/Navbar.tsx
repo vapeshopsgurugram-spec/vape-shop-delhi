@@ -132,33 +132,20 @@ export default function Navbar() {
         >
           <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3">
             <div className="flex items-center justify-between gap-3">
-              {/* 1. Left Logo */}
+              {/* 1. Left Logo (Logo Only, No Box, No Duplicate Text) */}
               <Link
                 href="/"
-                className="flex items-center gap-2.5 shrink-0 select-none group focus:outline-none"
+                className="flex items-center shrink-0 select-none group focus:outline-none"
                 title="Vape Shop in Delhi - Home"
               >
-                <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 shadow-sm border border-orange-200/80 group-hover:scale-105 transition-transform">
-                  <Image
-                    src="/Vape Shop Delhi Logo.png"
-                    alt="Vape Shop Delhi Logo"
-                    fill
-                    priority
-                    sizes="40px"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="flex flex-col justify-center">
-                  <div className="flex items-center text-base sm:text-xl font-black tracking-tight leading-none">
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 via-amber-500 to-orange-500">
-                      VAPE SHOP
-                    </span>
-                    <span className="text-slate-900 font-extrabold ml-1.5">DELHI</span>
-                  </div>
-                  <span className="text-[8px] sm:text-[9px] font-bold text-orange-600 uppercase tracking-[0.2em] mt-0.5">
-                    30–60 Min Express Store
-                  </span>
-                </div>
+                <Image
+                  src="/Vape Shop Delhi Logo.png"
+                  alt="Vape Shop Delhi"
+                  width={160}
+                  height={44}
+                  priority
+                  className="h-9 sm:h-11 w-auto object-contain group-hover:scale-[1.02] transition-transform"
+                />
               </Link>
 
               {/* 2. Center Desktop Navigation */}

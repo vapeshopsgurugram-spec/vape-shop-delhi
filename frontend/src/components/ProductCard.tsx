@@ -49,13 +49,13 @@ export default function ProductCard({ product }: ProductCardProps) {
         </Link>
 
         {/* Top-Left: 100% Authentic Pill */}
-        <span className="absolute top-2 left-2 z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-r from-orange-500 to-amber-500 text-white text-[10px] sm:text-[11px] font-bold shadow-sm">
-          <ShieldCheck className="w-3 h-3 shrink-0" />
+        <span className="absolute top-1.5 left-1.5 sm:top-2 sm:left-2 z-10 inline-flex items-center gap-0.5 sm:gap-1 px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full bg-gradient-to-r from-orange-500 to-amber-500 text-white text-[8.5px] sm:text-[11px] font-bold shadow-sm">
+          <ShieldCheck className="w-2.5 h-2.5 sm:w-3 sm:h-3 shrink-0" />
           <span>100% Authentic</span>
         </span>
 
         {/* Top-Right: Brand Tag */}
-        <span className="absolute top-2 right-2 z-10 px-2.5 py-1 rounded-lg bg-slate-900/90 backdrop-blur-xs text-white text-[10px] font-extrabold uppercase tracking-wider shadow-xs">
+        <span className="absolute top-1.5 right-1.5 sm:top-2 sm:right-2 z-10 px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg bg-slate-900/90 backdrop-blur-xs text-white text-[8.5px] sm:text-[10px] font-extrabold uppercase tracking-wider shadow-xs">
           {product.brand || "ORIGINAL"}
         </span>
       </div>
@@ -74,9 +74,9 @@ export default function ProductCard({ product }: ProductCardProps) {
         </div>
 
         {/* 3. Bottom Price + Arrow + Order Row */}
-        <div className="pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
-          <div className="flex items-baseline gap-1.5 min-w-0">
-            <span className="text-sm sm:text-lg font-black text-slate-900">
+        <div className="pt-2 sm:pt-2.5 border-t border-slate-100 flex items-center justify-between gap-1.5 sm:gap-2">
+          <div className="flex items-baseline gap-1 min-w-0">
+            <span className="text-[13px] sm:text-lg font-black text-slate-900 whitespace-nowrap">
               ₹{product.price.toLocaleString("en-IN")}
             </span>
             {product.originalPrice && product.originalPrice > product.price && (
@@ -86,11 +86,11 @@ export default function ProductCard({ product }: ProductCardProps) {
             )}
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
             <Link
               href={`/product/${product.slug || product.id}`}
               aria-label={`View ${product.name}`}
-              className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-orange-300 text-slate-700 hover:text-orange-600 flex items-center justify-center transition-colors"
+              className="hidden sm:flex w-9 h-9 rounded-xl bg-slate-50 hover:bg-orange-50 border border-slate-200 hover:border-orange-300 text-slate-700 hover:text-orange-600 items-center justify-center transition-colors"
             >
               <ArrowRight className="w-4 h-4" />
             </Link>
@@ -99,9 +99,9 @@ export default function ProductCard({ product }: ProductCardProps) {
               href={`https://wa.me/${STORE_INFO.whatsappNumber}?text=${whatsappMessage}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="h-8 sm:h-9 px-3 sm:px-3.5 rounded-xl bg-slate-900 hover:bg-orange-600 text-white text-[11px] sm:text-xs font-bold inline-flex items-center gap-1.5 shadow-xs transition-colors active:scale-95"
+              className="h-7 sm:h-9 px-2.5 sm:px-3.5 rounded-lg sm:rounded-xl bg-slate-900 hover:bg-orange-600 text-white text-[10px] sm:text-xs font-bold inline-flex items-center gap-1 sm:gap-1.5 shadow-xs transition-colors active:scale-95 whitespace-nowrap"
             >
-              <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+              <MessageCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
               <span>Order</span>
             </a>
           </div>
