@@ -126,6 +126,15 @@ export const BRANDS: BrandInfo[] = [
     description: "IQOS ILUMA uses revolutionary bladeless Smartcore Induction technology to heat TEREA tobacco sticks cleanly without burning, ash, or blade cleaning.",
     features: ["Bladeless Smartcore Induction", "AutoStart & FlexPuff Tech", "Zero Ash & Zero Blade Cleaning", "100% Sealed Imported Kits"],
   },
+  {
+    slug: "al-fakher",
+    name: "Al Fakher",
+    origin: "UAE / Global",
+    bestKnownFor: "Crown Bar 40K MegaMax, Double Apple Shisha Disposable",
+    tagline: "World-Famous Shisha Heritage in High-Puff Disposables",
+    description: "Al Fakher brings decades of authentic Middle Eastern shisha craftsmanship into sleek, rechargeable 40,000 puff DTL/MTL disposable vapes.",
+    features: ["Authentic Shisha Double Apple", "40,000 Puffs MegaMax", "Direct-to-Lung Smooth Draw", "Type-C Fast Charging"],
+  },
 ];
 
 export function getBrandBySlug(slug: string): BrandInfo | undefined {
